@@ -70,6 +70,40 @@ ev.ScpChat = Is the User allowed to talk in the Scp Chat (Does only Work if the 
 
 ev.SpectatorChat = Is the User allowed to talk in the Spectator Chat (Does only work if the Player is a Spectator)
 
+## PlayerBanEvent
+
+Activates when a Player gets banned
+
+Parameter: (ref PlayerBanEvent ev)
+
+ev.Allowed = Can the Player be Banned?
+
+TODO: Warten auf Rob
+
+## PlayerDeathEvent
+
+Activates when A Player die
+
+Parameter: (PlayerDeathEvent ev)
+
+ev.Info = HitInfos about the Death
+
+ev.Killer = The Player who killed someone
+
+ev.Player = The Player who gets killed
+
+## PlayerHurtEvent
+
+Activates when a Player Gets Hurt
+
+Parameter: (ref PlayerHurtEvent ev)
+
+ev.Info = HitInfos about the Hit
+
+ev.Attacker = The Player who attacks someone
+
+ev.Player = The Player who gets attacked
+
 # ScpEvents
 
 # ServerEvent
