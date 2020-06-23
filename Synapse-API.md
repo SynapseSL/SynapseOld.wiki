@@ -74,9 +74,15 @@ A Object which represents a Player
 
 **Hub** : Gives the ReferenceHub of the Player
 
-**ClassManager** : Gives The CharacterClassManager of the Player
+**ClassManager** : Gives the CharacterClassManager of the Player
 
-TODO: Restliche Player class
+**Inventory** : Gives the Inventory of the Player
+
+**PlayerStats** : Gives the Playerstats of the Player
+
+**ServerRoles** : Gives the ServerRoles of the Player
+
+TODO: Den rest der Klasse einfügen
 
 # Enums
 
