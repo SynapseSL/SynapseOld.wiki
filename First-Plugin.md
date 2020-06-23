@@ -2,7 +2,7 @@
 
 Install a Scp Server with Synapse so you can test your Plugins and have all required files.
 
-Goto your Serverfiles\SCPSL_Data\Managed and copy the assembly-CSharp.dll and [publicize](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher) it (It is also recommended to copy the files Assembly-CSharp-firstpass,Mirror,UnityEngine.CoreModule to the same directory the publicized assembly is).
+Goto your Serverfiles\SCPSL_Data\Managed and copy the assembly-CSharp.dll and [publicize](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher#synapse-patcher) it (It is also recommended to copy the files Assembly-CSharp-firstpass,Mirror,UnityEngine.CoreModule to the same directory the publicized assembly is).
 
 These files are your dependencies.Add them and the Synapse.dll to your project.
 
