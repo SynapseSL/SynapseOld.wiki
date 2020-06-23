@@ -25,6 +25,6 @@ namespace Example
     }
 }
 ```
-The Method OnEnable will be called by Synapse when your Plugins get loaded.In it you can start your Plugin.
+The Method OnEnable will be called by Synapse when your Plugins get loaded.In it you can start your Plugin.You can add `Log.Info("Hello");` in it and Your Plugin should write Hello in the Server Console when the Server starts
 
 Now look how the [Events](https://github.com/moelrobi/Synapse/wiki/Events) work so you can use them.
