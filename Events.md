@@ -30,7 +30,7 @@ namespace Example
 
         public override string GetName => "YourPluginName";
 
-        public void OnJoin(ref PlayerJoinEvent ev)
+        private void OnJoin(ref PlayerJoinEvent ev)
         {
             //Here can you Execute code that will be activated when a Player join.In ev are all informations about the Event like The Player that joins = ev.Player
         }
