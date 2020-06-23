@@ -19,7 +19,8 @@ ev.IsHurtRange = Is the Player in damage range
 ev.Triggerable = Can the Tesla activate?
 ```
 ## WarheadDetonationEvent
-Activates when the Detonation starts.
+Triggers when the Warhead is detonated.
+
 `No parameters required.`
 # PlayerEvents
 
