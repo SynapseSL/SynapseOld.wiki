@@ -1,4 +1,4 @@
-## General Informations
+## General Information
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
