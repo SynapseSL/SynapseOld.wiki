@@ -52,6 +52,14 @@
 
 A Object which represents a Room on the Map
 
+**Name** : The Name of the Room
+
+**Transform** : The Transform of the Room
+
+**Position** : The Position of the Room
+
+**Zone** : The [ZoneType](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums) in which the Room is
+
 # Player
 
 A Object which represents a Player
