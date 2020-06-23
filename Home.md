@@ -23,7 +23,7 @@
 
 * **[EventListe](https://github.com/moelrobi/Synapse/wiki/EventsList)**
 
-* **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin)**
+* **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 
 * **[API]**
 
