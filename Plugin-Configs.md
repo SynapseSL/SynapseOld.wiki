@@ -37,3 +37,32 @@ namespace Example
 }
 ```
 
+# ReloadConfigsEvent
+
+Your main Plugin class which inheritance from Synapse.Plugin contains a ConfigReloadEvent which is activated by Synapse when all Configs should be reloaded try to always implement this with your Configs so that the Owner can reload them
+
+Example:
+```
+using Synapse;
+
+namespace Example
+{
+    public class Example : Plugin
+    {
+        string exampleConfig;
+
+        public override void OnEnable()
+        {
+            ReloadConfigs(); //This will initialise the Configs The first time the Server starts
+            this.ConfigReloadEvent += ReloadConfigs; //This will Refresh always the Configs if the Owner want
+        }
+
+        public override string GetName => "YourPluginName";
+
+        public void ReloadConfigs()
+        {
+            exampleConfig = Plugin.GetString("example","Hello World");
+        }
+    }
+}
+```
