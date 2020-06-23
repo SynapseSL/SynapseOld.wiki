@@ -4,11 +4,11 @@
     * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installation)**
     * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
 
-* **[Commands]**
+* **[Configs]**
 
 * **[Permissions]**
 
-* **[Configs]**
+* **[Commands](https://github.com/moelrobi/Synapse/wiki/Synapse-Commands)**
 
 ## Developer Guides
 
