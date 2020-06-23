@@ -21,7 +21,7 @@ namespace Example
             {
                 {"commandfailed", "You have no permission to use this command!"},
                 {"commandsucces", "Command was executed!"}
-            }
+            };
 
             this.Translation.CreateTranslations(translations);
 
