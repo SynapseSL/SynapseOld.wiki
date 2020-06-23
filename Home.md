@@ -13,7 +13,7 @@
 
 ## Developer Guides
 
-* **[First Plugin]**
+* **[First Plugin](https://github.com/moelrobi/Synapse/wiki/First-Plugin)**
 
 * **[Configs]**
 
