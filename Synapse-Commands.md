@@ -1,16 +1,14 @@
 # Remote Admin Commands
 
-Commands you can use in the Remote Admin
+These commands can be used in the Remote Admin or the ServerConsole with `/` beforehand.
 
 ## ReloadPermission
 
-Reloads the permissions of all groups in the permission.yml file.
+Reloads the Synapse-Permissions of the permission.yml file.
 
-required Permission: sy.reload.permission
-
+Required Permission: `sy.reload.permission`
 
 ## ReloadConfigs
+Reloads every plugin config, who implemented this feature.
 
-Reloads all Configs from each Plugin,which support this feature.
-
-required Permission: sy.reload.configs
+Required Permission: `sy.reload.configs`
