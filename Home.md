@@ -19,7 +19,7 @@
 
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Plugin-Configs)**
 
-* **[Translations]**
+* **[Translations](https://github.com/moelrobi/Synapse/wiki/Translations)**
 
 * **[EventListe](https://github.com/moelrobi/Synapse/wiki/EventsList)**
 
