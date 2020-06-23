@@ -1,7 +1,6 @@
 ## General Informations
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
-
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
 
 ## Hosting Guides
