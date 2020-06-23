@@ -9,7 +9,7 @@ Add the `Synapse.dll` to your project. (Please note that it is recomended to inc
 Create a Class which inherit from Synapse.Plugin and override `void OnEnable()` and `string GetName` to the Class.
 
 Doing that should resolve in a Plugin that is looking like this:
-```
+```csharp
 using Synapse;
 
 namespace Example
