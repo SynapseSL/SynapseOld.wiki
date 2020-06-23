@@ -1,6 +1,6 @@
 ## General Informations
 
-* **[Synapse]**
+* **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
 
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
 
