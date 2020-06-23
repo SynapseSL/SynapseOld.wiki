@@ -1,3 +1,13 @@
+TODO:
+1. Synapse
+2. Features
+3. Windows
+4. Linux
+5. Finish EventList
+6. Finish Api
+7. Components
+8. MEC
+
 ## General Information
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
