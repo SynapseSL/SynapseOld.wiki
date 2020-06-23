@@ -1,7 +1,7 @@
 ## Hosting Guides
 
 * **Installation:**
-    * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installations)**
+    * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installation)**
     * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
 
 * **[Commands]**
