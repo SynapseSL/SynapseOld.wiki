@@ -9,7 +9,7 @@ With this.Translation.GetTranslation(Key) can you get the Translation and if the
 Example:
 ```
 using Synapse;
-using using System.Collections.Generic;;
+using System.Collections.Generic;;
 
 namespace Example
 {
