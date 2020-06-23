@@ -1,14 +1,14 @@
 # First Steps
 
-Install a Scp Server with Synapse so you can test your Plugins and have all required files.
+Install an [SCP:SL Dedicated Server](https://steamdb.info/app/996560/) with Synapse so you can test your plugins and have all required files.
 
-Goto your Serverfiles\SCPSL_Data\Managed and copy the assembly-CSharp.dll and [publicize](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher#synapse-patcher) it (It is also recommended to copy the files Assembly-CSharp-firstpass,Mirror,UnityEngine.CoreModule to the same directory the publicized assembly is).
+Follow the guide in the wiki [how to create the required Assemblies](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)
 
-These files are your dependencies.Add them and the Synapse.dll to your project.
+Add the `Synapse.dll` to your project. (Please note that it is recomended to include the `Assembly-CSharp-Synapse-publicized.dll` for most Applications.)
 
-Create a Class which inheritance from Synapse.Plugin and then you should have 2 Errors.
+Create a Class which inherit from Synapse.Plugin and override `void OnEnable()` and `string GetName` to the Class.
 
-add a void OnEnable() and a string GetName to the class and it should look like this
+Doing that should resolve in a Plugin that is looking like this:
 ```
 using Synapse;
 
@@ -25,6 +25,7 @@ namespace Example
     }
 }
 ```
-The Method OnEnable will be called by Synapse when your Plugins get loaded.In it you can start your Plugin.You can add `Log.Info("Hello");` in it and Your Plugin should write Hello in the Server Console when the Server starts
 
-Now look how the [Events](https://github.com/moelrobi/Synapse/wiki/Events) work so you can use them.
+The Method `OnEnable` will be called by Synapse when your plugin gets loaded. For example: You can add `Log.Info("Hello World");` to log a `Hello World` message inside your Server Console.
+
+Next-Step is to look into the [Events](https://github.com/moelrobi/Synapse/wiki/Events) to hook them and create your real first plugin. :)
