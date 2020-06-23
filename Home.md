@@ -17,7 +17,7 @@
 
 * **[Events](https://github.com/moelrobi/Synapse/wiki/Events)**
 
-* **[Configs]**
+* **[Configs](https://github.com/moelrobi/Synapse/wiki/Plugin-Configs)**
 
 * **[Translations]**
 
