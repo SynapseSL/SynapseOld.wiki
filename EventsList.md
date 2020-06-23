@@ -78,7 +78,13 @@ Parameter: (ref PlayerBanEvent ev)
 
 ev.Allowed = Can the Player be Banned?
 
-TODO: Warten auf Rob
+ev.BannedPlayer = The Player who gets banned
+
+ev.Issuer = The Admin who bans a Player
+
+ev.Duration = The Duration of the ban
+
+ev.Reason = The Reason of the ban
 
 ## PlayerDeathEvent
 
