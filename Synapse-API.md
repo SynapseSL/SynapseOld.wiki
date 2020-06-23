@@ -26,14 +26,6 @@
 
 **GetRandomSpawnPoint(RoleType)** : Gives you a Random Spawnpoint of the Class
 
-# PlayerExtensions.
-
-**RaMessage()** : Gives a Player a Message in the RemoteAdmin
-
-**GetAllPlayers()** : Gives all Players on the Server (or all Players with the Role)
-
-**GetPlayer()** : Gives you the Player
-
 **StartNuke()** : Starts the Nuke
 
 **StopNuke()** : Stops the Nuke
@@ -47,6 +39,14 @@
 **ClearBroadcasts()** : Clear all Broadcasts from all Players
 
 **TurnOffAllLights(duration,onlyHeavy)** : Deactivates the Lights
+
+# PlayerExtensions.
+
+**RaMessage()** : Gives a Player a Message in the RemoteAdmin
+
+**GetAllPlayers()** : Gives all Players on the Server (or all Players with the Role)
+
+**GetPlayer()** : Gives you the Player
 
 # Room
 
