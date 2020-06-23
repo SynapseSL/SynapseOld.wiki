@@ -8,7 +8,7 @@
 * **Installation:**
     * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installation)**
     * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
-    * **[Create the assembly-CSharp on your own](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
+    * **[Create your own Assembly-CSharp]https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 * **[Plugins](https://github.com/moelrobi/Synapse/wiki/Plugins)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Configs)**
 * **[Commands](https://github.com/moelrobi/Synapse/wiki/Synapse-Commands)**
