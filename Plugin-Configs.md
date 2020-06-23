@@ -1,8 +1,8 @@
-# Server-Configs
+# Server Configs
 
-You can use Synapse.Plugin.Config to get the configs that are in [server-configs.yml](https://github.com/moelrobi/Synapse/wiki/Configs#server-configyml)
+You can use the `Synapse.Plugin.Config` to get the configs that are in [server-configs.yml](https://github.com/moelrobi/Synapse/wiki/Configs#server-configyml)
 
-It is a Yaml Config so you can do `Config.GetString("configname","default value");` or `Config.GetInt("configname",default value)` etc. to get the values
+This is a YAML config so you can do for example: `Config.GetString("configname","default value");` or `Config.GetInt("configname",default value)` to get the values.
 
 Example:
 ```
@@ -13,14 +13,14 @@ In the Config file
 myplugin_enabled: false (or true)
 ```
 
-# Own-Configs
+# Own Configs
 
-If you need a own config file, you can just create one in your Own Directory which synapse creates for you.
+If you need an own config file, you can just create one in your own directory which Synapse creates for you.
 
-You just have to get the string OwnPluginFolder in your Plugin and create a file in it.
+If you add the string `OwnPluginFolder` inside your Plugin and create a file, Synapse will automaticly create a folder.
 
 Example:
-```
+```csharp
 using Synapse;
 
 namespace Example
@@ -39,10 +39,10 @@ namespace Example
 
 # ReloadConfigsEvent
 
-Your main Plugin class which inheritance from Synapse.Plugin contains a ConfigReloadEvent which is activated by Synapse when all Configs should be reloaded try to always implement this with your Configs so that the Owner can reload them
+Your main plugin class which inherit from Synapse.Plugin contains a `ConfigReloadEvent` which is activated by Synapse when all configs are to be reloaded. Try to always implement this with your plugin, if you are using configs, so that the Server Administrator can reload the configs.
 
 Example:
-```
+```csharp
 using Synapse;
 
 namespace Example
@@ -53,8 +53,8 @@ namespace Example
 
         public override void OnEnable()
         {
-            ReloadConfigs(); //This will initialise the Configs The first time the Server starts
-            this.ConfigReloadEvent += ReloadConfigs; //This will Refresh always the Configs if the Owner want
+            ReloadConfigs(); //This will initialise the configs the first time the Server starts.
+            this.ConfigReloadEvent += ReloadConfigs; //This will refresh the configs if the Server Admin wants to reload the configs
         }
 
         public override string GetName => "YourPluginName";
