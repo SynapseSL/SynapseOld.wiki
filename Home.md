@@ -24,5 +24,5 @@
 * **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 * **[API](https://github.com/moelrobi/Synapse/wiki/Synapse-API)**
 * **[Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony)**
-* **[Components]**
-* **[MEC]**
+* **[Components](https://github.com/moelrobi/Synapse/wiki/Components)**
+* **[MEC](https://github.com/moelrobi/Synapse/wiki/MEC)**
