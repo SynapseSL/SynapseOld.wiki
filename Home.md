@@ -21,8 +21,8 @@
 
 * **[Translations]**
 
-* **[Example Plugin]**
+* **[EventListe](https://github.com/moelrobi/Synapse/wiki/EventsList)**
 
-* **[Events]**
+* **[Example Plugin]**
 
 * **[API]**
