@@ -17,7 +17,7 @@ These are the Configs Synapse use in this file
 Example:
 
 ```
-synapse_femur: 1
+synapse_femur: 2
 synapse_remote_keycard: true
 ```
 
