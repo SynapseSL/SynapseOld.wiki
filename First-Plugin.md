@@ -26,3 +26,5 @@ namespace Example
 }
 ```
 The Method OnEnable will be called by Synapse when your Plugins get loaded.In it you can start your Plugin.
+
+Now show how the [Events](https://github.com/moelrobi/Synapse/wiki/Events) work so you can use them.
