@@ -12,7 +12,7 @@ These are the Configs Synapse use in this file
 | Config        | Type | Default | Description
 | :-------------: | :---------: | :---------: | :------ |
 | synapse_femur | int | 1 | How Many Persons are needed to contain Larry. |
-| synapse_remote_keycard | Boolean | True | Can a Player open a door without need of equip his Keycard |
+| synapse_remote_keycard | Boolean | False | Can a Player open a door without need of equip his Keycard |
 
 Example:
 
