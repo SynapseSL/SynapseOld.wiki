@@ -15,7 +15,7 @@ myplugin_enabled: false (or true)
 
 # Own-Configs
 
-If you need a own config file like you can just create one in your Own Folder that synapse creates for you.
+If you need a own config file, you can just create one in your Own Directory which synapse creates for you.
 
 You just have to get the string OwnPluginFolder in your Plugin and create a file in it.
 
