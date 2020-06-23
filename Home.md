@@ -19,7 +19,7 @@
 * **[Events](https://github.com/moelrobi/Synapse/wiki/Events)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Plugin-Configs)**
 * **[Translations](https://github.com/moelrobi/Synapse/wiki/Translations)**
-* **[EventListe](https://github.com/moelrobi/Synapse/wiki/EventsList)**
+* **[EventList](https://github.com/moelrobi/Synapse/wiki/EventList)**
 * **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 * **[API](https://github.com/moelrobi/Synapse/wiki/Synapse-API)**
 * **[Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony)**
