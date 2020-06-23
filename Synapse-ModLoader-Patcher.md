@@ -5,7 +5,7 @@ First of all build the `SynapseModLoader`-Project and copy the produced DLL to t
 
 Then drag the clean vanilla `Assembly-CSharp.dll` from the main dedicated server onto the patcher.exe
 
-** NOTE: The Assembly needs to be in the directory of the patcher in Order to work. **
+**NOTE: The Assembly needs to be in the directory of the patcher in Order to work.**
 
 This will create two files:
 
