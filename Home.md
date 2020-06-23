@@ -2,10 +2,12 @@
 
 * **Installation:**
     * **[Windows]**
-    * **[Linus]**
+    * **[Linux]**
 
 * **[Commands]**
 
 * **[Permissions]**
 
 * **[Configs]**
+
+## Developer Guides
