@@ -1,6 +1,6 @@
 ## General Information
 
-* **[Synapse]**
+* **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
 
 ## Hosting Guides
@@ -22,6 +22,6 @@
 * **[EventListe](https://github.com/moelrobi/Synapse/wiki/EventsList)**
 * **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 * **[API](https://github.com/moelrobi/Synapse/wiki/Synapse-API)**
-* **[Harmony]**
-* **[Components]**
-* **[MEC]**
+* **[Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony)**
+* **[Components](https://github.com/moelrobi/Synapse/wiki/Components)**
+* **[MEC](https://github.com/moelrobi/Synapse/wiki/MEC)**
