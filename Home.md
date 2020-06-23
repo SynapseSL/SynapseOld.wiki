@@ -11,3 +11,15 @@
 * **[Configs]**
 
 ## Developer Guides
+
+* **[First Plugin]**
+
+* **[Configs]**
+
+* **[Translations]**
+
+* **[Example Plugin]**
+
+* **[Events]**
+
+* **[API]**
