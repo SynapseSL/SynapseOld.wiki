@@ -68,22 +68,19 @@ Invoked when a player dies
 
 Parameter: `(PlayerDeathEvent ev)`
 ```
-ev.Info = HitInfos about the death
+ev.Info = Hitinfos about the death
 ev.Killer = The Player who killed someone
 ev.Player = The Player who got killed
 ```
 ## PlayerHurtEvent
+Invoked when a Player gets hurt
 
-Activates when a Player Gets Hurt
-
-Parameter: (ref PlayerHurtEvent ev)
-
-ev.Info = HitInfos about the Hit
-
-ev.Attacker = The Player who attacks someone
-
+Parameter: `(ref PlayerHurtEvent ev)`
+```
+ev.Info = Hitinfos about the Hit
+ev.Attacker = The Player who attacked someone
 ev.Player = The Player who gets attacked
-
+```
 # ScpEvents
 
 # ServerEvent
