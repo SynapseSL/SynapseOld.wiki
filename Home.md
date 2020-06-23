@@ -2,7 +2,7 @@
 
 * **Installation:**
     * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installations)**
-    * **[Linux]**
+    * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
 
 * **[Commands]**
 
