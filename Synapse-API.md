@@ -76,6 +76,8 @@ A Object which represents a Player
 
 **ClassManager** : Gives The CharacterClassManager of the Player
 
+TODO: Rest of the Player class
+
 # Enums
 
 * ***RaCategory***
