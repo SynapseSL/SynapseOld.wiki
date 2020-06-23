@@ -2,13 +2,13 @@
 
 We have 4 Types of Events
 
-1. **[MapEvents]**
+1. **[MapEvents](https://github.com/moelrobi/Synapse/wiki/EventsList#mapevents)**
 
-2. **[PlayerEvents]**
+2. **[PlayerEvents](https://github.com/moelrobi/Synapse/wiki/EventsList#playerevents)**
 
-3. **[ScpEvents]**
+3. **[ScpEvents](https://github.com/moelrobi/Synapse/wiki/EventsList#scpevents)**
 
-4. **[ServerEvent]**
+4. **[ServerEvent](https://github.com/moelrobi/Synapse/wiki/EventsList#serverevent)**
 
 In order to use them add `using Synapse.Events` at the top and hook the Events from the Events class that you need.
 
