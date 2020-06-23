@@ -9,7 +9,7 @@
 * **Installation:**
     * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installation)**
     * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
-    * **[Install on a not supported Scp:SL version](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
+    * **[Create the assembly-CSharp on your own](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 * **[Plugins](https://github.com/moelrobi/Synapse/wiki/Plugins)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Configs)**
 * **[Commands](https://github.com/moelrobi/Synapse/wiki/Synapse-Commands)**
