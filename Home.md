@@ -15,6 +15,8 @@
 
 * **[First Plugin](https://github.com/moelrobi/Synapse/wiki/First-Plugin)**
 
+* **[Events]**
+
 * **[Configs]**
 
 * **[Translations]**
