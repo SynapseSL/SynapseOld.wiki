@@ -33,7 +33,7 @@ It Exist 3 Types of Groups:
 
 3. ServerGroups: when the name of the ServerGroup(config_remoteadmin.txt) match the name of the PermissionGroup every Player with the Server Group get the Permission
 
-You can also inheritance a group just add inheritance: and list the Groups like the permissions
+You can also inheritance a group just add inheritance: and list the Groups like the permissions **WARNING** Inheritance works only upwards that means in the Example below the Group northwood cant inheritance of Admin or Owner but User
 
 The Permission .* Gives all Permissions
 
