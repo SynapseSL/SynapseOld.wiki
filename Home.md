@@ -25,7 +25,7 @@
 
 * **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 
-* **[API]**
+* **[API](https://github.com/moelrobi/Synapse/wiki/Synapse-API)**
 
 * **[Harmony]**
 
