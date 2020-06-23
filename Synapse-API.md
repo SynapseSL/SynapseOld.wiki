@@ -1,4 +1,10 @@
-# Map
+# Map.
+
+**WarheadController** : Gives you The WarheadController.
+
+**RoundLock** : Activates/Deactivates the RoundLock (if the Round can end)
+
+**LobbyLock** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
 
 # PlayerExtensions
 
