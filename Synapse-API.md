@@ -6,7 +6,13 @@
 
 **LobbyLock** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
 
-# PlayerExtensions
+# PlayerExtensions.
+
+**RaMessage()** : Gives a Player a Message in the RemoteAdmin
+
+**GetAllPlayers()** : Gives all Players on the Server (or all Players with the Role)
+
+**GetPlayer()** : Gives you the Player
 
 # Room
 
