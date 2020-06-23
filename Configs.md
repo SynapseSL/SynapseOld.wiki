@@ -1,20 +1,20 @@
 # Configs
 
-Every Server has his own Server Config Folder in Synapse\ServerConfigs named after his serverport where the most configs are.
+Every Server has his own Server Config folder in `%appdata%\Synapse\ServerConfigs`(Windows) or `.config/Synapse/ServerConfigs`(Linux) named after his ServerPort.
 
 ## server-config.yml
 
-It is the main Server config for the most plugin and synapse configs.
+This is the main Server Config for Synapse and most Plugins. 
 
-You have to add the configs on your own and are not added by Synapse
+You **need** to add the configuration on your own. These are **not** added by Synapse.
 
-These are the Configs Synapse use in this file
+These are the default configs for Synapse
 | Config        | Type | Default | Description
 | :-------------: | :---------: | :---------: | :------ |
 | synapse_femur | int | 1 | How Many Persons are needed to contain Larry. |
 | synapse_remote_keycard | Boolean | False | Can a Player open a door without need of equip his Keycard |
 
-Example:
+Example on a (only Synapse related) Config.yml:
 
 ```
 synapse_femur: 2
@@ -23,19 +23,20 @@ synapse_remote_keycard: true
 
 ## permissions.yml
 
-It is the permissions Config of the Player Groups used by Plugins to Check if a Player is allowed for something like a Command.
+This is the permissions config based on RA Groups used by plugins to check if a Player is allowed to issue a RACommand.
 
-It Exist 3 Types of Groups:
+There are three types of groups:
 
-1. Default: add default:true to a group and every player who has no Group become this Group
+1. Default: Add `default: true` to one group and every player, on the server becomes the permission.
+2. Northwood: Add `northwood: true` to one group and every Northwood-Studio Staff member becomes the permission of the group
+3. ServerGroups: When a group found in the `config_remoteadmin.txt` match the name of the PermissionGroup every member of the Role become the specified permissions
 
-2. Northwood: add northwood: true to a group and every Northwood staff become the Permission of the Group
+You can also inherit a group. Just add `inheritance: ` and list the groups like the permissions.
 
-3. ServerGroups: when the name of the ServerGroup(config_remoteadmin.txt) match the name of the PermissionGroup every Player with the Server Group get the Permission
+**Attention!**
+Inheritance works **only** upwards, meaning in the example below the Group `northwood` cant inherit of `admin` or `owner` but `user`
 
-You can also inheritance a group just add inheritance: and list the Groups like the permissions **WARNING** Inheritance works only upwards that means in the Example below the Group northwood cant inheritance of Admin or Owner but User
-
-The Permission .* Gives all Permissions
+The Permission `.*` is a wildcard for all permissions.
 
 **Example:**
 
@@ -60,10 +61,10 @@ groups:
         - .*
 ```
 
-You can use [this](https://codebeautify.org/yaml-validator) to check if your Permissions setup are correct.
+You can use [this](https://codebeautify.org/yaml-validator) Validator to check if your permissions are correct.
 
-## Plugin-translation.txt
+## `Plugin`-translation.txt
 
-Every Plugin can create such a file to support Custom Translation.
+Every plugin can create a file to support custom translations.
 
-Just Change the Line you want and the Plugin (should) use it instead of the default text.
+Just change the line you want, the plugin (should, if supported by the plugin author) use the text, instead of the default text.
