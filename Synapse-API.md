@@ -16,7 +16,11 @@
 
 # Room
 
+A Object which represents a Room on the Map
+
 # Player
+
+A Object which represents a Player
 
 # Enums
 
