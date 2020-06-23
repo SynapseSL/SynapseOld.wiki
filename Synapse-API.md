@@ -1,3 +1,11 @@
+# Log.
+
+**Info(message)** : Send a Info Message in the ServerConsole
+
+**Warn(message)** : Send a Warn Message in the ServerConsole
+
+**Error(message)** : Send a Error Message in the ServerConsole
+
 # Map.
 
 **WarheadController** : Gives you The WarheadController.
