@@ -64,6 +64,10 @@ A Object which represents a Room on the Map
 
 A Object which represents a Player
 
+**Hub** Gives the ReferenceHub of the Player
+
+**ClassManager** Gives The CharacterClassManager of the Player
+
 # Enums
 
 * ***RaCategory***
