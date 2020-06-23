@@ -6,6 +6,26 @@
 
 **LobbyLock** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
 
+**FriendlyFire** : Activates/Deactivates the FriendlyFire on The Server
+
+**Lifts** : Gives you a List of all Lifts
+
+**Rooms** : Gives you a List of all [Rooms](https://github.com/moelrobi/Synapse/wiki/Synapse-API#room)
+
+**IsNukeDetonated** : Is the Nuke Detonated?
+
+**IsNukeInProgress** : Is the Nuke in Progress?
+
+**ActivatedGenerators** : How many Generators are activated?
+
+**GetDoorPos(doorname)** : Gives the Position of the Door with that name
+
+**GetRidPos(ridname)** : Gives you the Position of the cubes you can see when you write "showrids" in the console
+
+**GetRoomPos(string name)** : Gives the Position of the Room with that name
+
+**GetRandomSpawnPoint(RoleType)** : Gives you a Random Spawnpoint of the Class
+
 # PlayerExtensions.
 
 **RaMessage()** : Gives a Player a Message in the RemoteAdmin
@@ -13,6 +33,20 @@
 **GetAllPlayers()** : Gives all Players on the Server (or all Players with the Role)
 
 **GetPlayer()** : Gives you the Player
+
+**StartNuke()** : Starts the Nuke
+
+**StopNuke()** : Stops the Nuke
+
+**DetonateNuke()** : Detonates the Nuke
+
+**IsGroupAllowed(groupname, permission)** : Has the Group the Permission?
+
+**Broadcast(message,duration)** : Gives all Players a Broadcast
+
+**ClearBroadcasts()** : Clear all Broadcasts from all Players
+
+**TurnOffAllLights(duration,onlyHeavy)** : Deactivates the Lights
 
 # Room
 
