@@ -1,35 +1,26 @@
 # MapEvents
 
-## DoorInteractEvent:
+## DoorInteractEvent
+Invokes when a Player presses use on a door.
 
-Actiavtes when a Player open a door.
-
-Parameter: (ref DoorInteractEvent ev)
-
-ev.Player = The Player who opens the Door
-
-ev.Allow = Can the Player open the door?
-
-ev.Door = The Door which the player try to open
-
+Parameters: `(ref DoorInteractEvent ev)`
+```
+ev.Player = The Player who used the door
+ev.Allow = Allow the player to open the door?
+ev.Door = The Door which the player tried to open
+```
 ## TeslaTriggerEvent
+Invokes when a Tesla is activated.
 
-Activates when a Tesla is activated
-
-Parameter: (ref TeslaTriggerEvent ev)
-
-ev.Player = The Player who activates the Tesla
-
-ev.IsHurtRange = Is the Player so near that he get Damage?
-
-ev.Triggerable = Are the Tesla allowed to activated
-
+Parameter: `(ref TeslaTriggerEvent ev)`
+```
+ev.Player = The Player who activated the Tesla
+ev.IsHurtRange = Is the Player in damage range
+ev.Triggerable = Can the Tesla activate?
+```
 ## WarheadDetonationEvent
-
 Activates when the Detonation starts.
-
-Parameter: ()
-
+`No parameters required.`
 # PlayerEvents
 
 ## PlayerJoinEvent
