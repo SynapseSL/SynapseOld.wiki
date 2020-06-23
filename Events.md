@@ -4,7 +4,7 @@ We have 4 Types of Events
 
 1. **[MapEvents](https://github.com/moelrobi/Synapse/wiki/EventList#mapevents)**
 
-2. **[PlayerEvents](https://github.com/moelrobi/Synapse/wiki/Eventsist#playerevents)**
+2. **[PlayerEvents](https://github.com/moelrobi/Synapse/wiki/EventList#playerevents)**
 
 3. **[ScpEvents](https://github.com/moelrobi/Synapse/wiki/EventList#scpevents)**
 
