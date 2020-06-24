@@ -229,5 +229,74 @@ ev.NewLvl = The New Level of Scp079
 ev.Player = The Player that is Scp079
 ```
 
-
 # ServerEvent
+
+## RoundRestartEvent
+Invoked when the round restarts
+
+Parameter: `No Parameter`
+
+## RoundEndEvent
+Invoked when the round ends
+
+Parameter: `No Parameter`
+
+## RoundStartEvent
+Invoked when the round starts
+
+Parameter: `No Parameter`
+
+## RemoteComandEvent
+Invoked when a RA (Remote Admin) Command is Entered
+
+Parameter: `(ref RemoteCommandEvent ev)`
+```
+ev.Allow = Allow the Command to be used.
+ev.Sender = The Sender of the Command
+ev.Command = The Command sent
+```
+
+## ConsoleCommandEvent
+Invoked when a Player used the Local Console to sent a Command
+
+Parameter: `(ref ConsoleCommandEvent ev)`
+```
+ev.Command = The Command issued
+ev.Player = The Player that used the Command
+```
+
+## TeamRespawnEvent
+Invoked when one team respawnes.
+
+Parameter: `(ref TeamRespawnEvent ev)`
+```
+ev.Allow = Allow the team to respawn?
+ev.IsChaos = Is the Respawning Team CI or MTF?
+ev.RespawnList = A List of Players that is being respawned
+ev.UseTickets = Subtract the Tickets?
+```
+
+## PreAuthenticationEvent
+Invoked when the Player PreAuthenticates.
+
+Parameter: `(ref PreAuthenticationEvent ev)`
+```
+ev.Allow = Allow the User to Connect?
+ev.Request = The Authentication Request sent
+ev.UserId = The UserId who authenticated.
+```
+
+## WaitingForPlayersEvent
+Invoked when the Server is WaitingForPlayers.
+
+Parameter: `No Parameter`
+
+## CheckRoundEndEvent
+Invoked when the Round is comming to the End.
+
+Parameter: `(ref CheckRoundEndEvent ev)`
+```
+ev.Allow = Allow the Round to End
+ev.ForceEnd = Force the Round to End, even if no winner is detement
+ev.LeadingTeam = The Team that won in the end.
+```
