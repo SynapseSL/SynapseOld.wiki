@@ -70,19 +70,117 @@ A Object which represents a Room on the Map
 
 # Player
 
-A Object which represents a Player
+A Object which represents a Player.
 
-**Hub** : Gives the ReferenceHub of the Player
+It Contains almost every component from ReferenceHub.
 
-**ClassManager** : Gives the CharacterClassManager of the Player
+**NickName** : The Name of the Player
 
-**Inventory** : Gives the Inventory of the Player
+**PlayerID** : The Playerid of the Player (The id you can see in the Remote Admin)
 
-**PlayerStats** : Gives the Playerstats of the Player
+**UserID** : The UserId of the Player(steam64/discord id,etc.)
 
-**ServerRoles** : Gives the ServerRoles of the Player
+**CustomUserID** : The Second User ID Stored in the Player
 
-TODO: Den rest der Klasse einfügen
+**IpAddress** : The Ip Address of the Player
+
+**Noclip** : Can the User fly and go through walls
+
+**OverWatch** : Should the User stay always in Spectator
+
+**Bypass** : Can the Player open everything without Keycard
+
+**GodMode** : Can the Player take Damage/Die
+
+**Scale** : The Size of the Player
+
+**Position** : The Position of the Player
+
+**RotationVector** : The Rotation Vector of the Player
+
+**Rotation** : The Rotation of the Player
+
+**Health** : The Health of the Player
+
+**MaxHealth** : The max Hearth a Player can get (with medkits etc.)
+
+**ArtificialHealth** : The Extra Health of the Player (adrenaline)
+
+**MaxArtificialHealth** : The max ArtificialHealth a Player can get (with adrenaline)
+
+**Role** : The RoleType of the Player
+
+**Team** : The Team of the Player
+
+**Side** : The Side the Player is in (D-Personnels will get the Team Chaos,Scientist will get the Team MTF)
+
+**CurRoom** : The Room where the player currently is
+
+**Connection** : The NetworkConnection of the Player (often used by vanilla methods)
+
+**Items** : All items the Player has
+
+**Cuffer** : The Person who cuffed the Player (will be null if no one cuffden him and if you set it to null he will be free)
+
+**Ammo5** : How Much Ammo5 has the Player
+
+**Ammo7** : How Much Ammo7 has the Player
+
+**Ammo9** : How Much Ammo9 has the Player
+
+**Rank** : The UserGroup the player is in
+
+**GroupName** : The Name of the Group the User has
+
+**RankColor** : The Color of the Rank (Note: This will not change the Permissions)
+
+**RankName** : The Name which is shown (Note: This will not change the Permissions)
+
+**IsMuted** : Is the Player Muted
+
+**IsIntercomMuted** : Is the Player Muted in the Intercom
+
+**FriendlyFire** : Is FriendlyFire Enabled on this Specific User
+
+**Camera** : The Current Camera the Player use (079)
+
+**RotationFloat** : The Rotation float of the Player
+
+**IsCuffed** : Is the Player cuffed?
+
+**IsReloading** : Is the Player reloading right now his weapons?
+
+**IsZooming** : Is the Player currently zooming with his weapon
+
+**IsDead** : Is the Player Dead
+
+**Kick()** : Kicks the Player
+
+**Ban(duration,reason)** : Bans the Player
+
+**CheckPermission(permission)** : Checks if the user has Permission example : `ev.Player.CheckPermission(ab.command)`
+
+**GiveTextHint(message)** : Gives the Player a Text Hint on his Screen
+
+**ClearBroadcasts()** : Clear all Broadcast the Player has currently
+
+**Broadcast(time,message)** : Gives the Player a Broadcast
+
+**InstantBroadcast()** : Clear all previous Broadcasts and send the broadcast instant to the Player
+
+**SendConsoleMessage(message)** : Send a Message in the Console of the Player
+
+**ShowTag()** : Shows everyone the RankName the Player has
+
+**HideTag()** : Hides for normal player the RankName the Player has
+
+**GiveItem(ItemType)** : Gives the Player a Item
+
+**GiveEffect([Effect](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums))** : Gives the Player a Effect
+
+**RaLogin()** : Allow the Player to open the RemoteAdmin
+
+**RaLogout()** : Denied the Access to the RemoteAdmin
 
 # Enums
 
