@@ -1,4 +1,4 @@
-# Windows
+# Linux
 
 1. Download the latest Synapse.zip version from [Releases](https://github.com/moelrobi/Synapse/releases)
 
