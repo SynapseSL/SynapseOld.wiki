@@ -166,7 +166,7 @@ It contains almost every component from `ReferenceHub`.
 
 **`GiveTextHint(string message, float duration = 5f)`** : Gives the player a text hint on his screen
 
-**`ClearBroadcasts()** : Clear all Broadcast the Player has currently
+**`ClearBroadcasts()`** : Clear all Broadcast the Player has currently
 
 **`Broadcast(ushort time, string message)`** : Sends a broadcast to the player
 
