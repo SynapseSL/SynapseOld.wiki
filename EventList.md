@@ -152,6 +152,8 @@ These are the Parameters used for these Events:
   - GeneratorOpenEvent
   - GeneratorCloseEvent
 
+Paramater: `(ref GeneratorEvent ev)`
+
 ```
 ev.Allow = Allow the Event?
 ev.Generator = The Generator that is being used.
