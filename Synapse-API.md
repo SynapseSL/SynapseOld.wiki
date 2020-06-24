@@ -10,179 +10,183 @@
 
 # Map
 
-**WarheadController** : Gives you The WarheadController.
+**`WarheadController`** : Gives you the WarheadController.
 
-**RoundLock** : Activates/Deactivates the RoundLock (if the Round can end)
+**`RoundLock`** : Activates/Deactivates the RoundLock (if the Round can end)
 
-**LobbyLock** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
+**`LobbyLock`** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
 
-**FriendlyFire** : Activates/Deactivates the FriendlyFire on The Server
+**`FriendlyFire`** : Activates/Deactivates the FriendlyFire on the server
 
-**Lifts** : Gives you a List of all Lifts
+**`Lifts`** : Gives you a list of all lifts
 
-**Rooms** : Gives you a List of all [Rooms](https://github.com/moelrobi/Synapse/wiki/Synapse-API#room)
+**`Rooms`** : Gives you a list of all [rooms](https://github.com/moelrobi/Synapse/wiki/Synapse-API#room)
 
-**IsNukeDetonated** : Is the Nuke Detonated?
+**`IsNukeDetonated`** : Is the nuke detonated?
 
-**IsNukeInProgress** : Is the Nuke in Progress?
+**`IsNukeInProgress`** : Is the nuke in progress?
 
-**ActivatedGenerators** : How many Generators are activated?
+**`ActivatedGenerators`** : How many generators are activated?
 
-**GetDoorPos(doorname)** : Gives the Position of the Door with that name
+**`GetDoorPos(String doorname)`** : Gives the position of the door with that name
 
-**GetRidPos(ridname)** : Gives you the Position of the cubes you can see when you write "showrids" in the console
+**`GetRidPos(String ridname)`** : Gives you the position of the cubes you can see when you write "showrids" in the console
 
-**GetRoomPos(string name)** : Gives the Position of the Room with that name
+**`GetRoomPos(string name)`** : Gives the position of the room with that name
 
-**GetRandomSpawnPoint(RoleType)** : Gives you a Random Spawnpoint of the Class
+**`GetRandomSpawnPoint(RoleType roleType)`** : Gives you a random spawnpoint of the Role
 
-**StartNuke()** : Starts the Nuke
+**`StartNuke()`** : Starts the nuke
 
-**StopNuke()** : Stops the Nuke
+**`StopNuke()`** : Stops the nuke
 
-**DetonateNuke()** : Detonates the Nuke
+**`DetonateNuke()`** : Detonates the nuke
 
-**IsGroupAllowed(groupname, permission)** : Has the Group the Permission?
+**`IsGroupAllowed(String groupname, String permission)`** : Has the group the permission?
 
-**Broadcast(message,duration)** : Gives all Players a Broadcast
+**`Broadcast(String message, int duration)`** : Gives all players a broadcast
 
-**ClearBroadcasts()** : Clear all Broadcasts from all Players
+**`ClearBroadcasts()`** : Clear all broadcasts from all players
 
-**TurnOffAllLights(duration,onlyHeavy)** : Deactivates the Lights
+**`TurnOffAllLights(int duration, bool onlyHeavy = false)`** : Deactivates the lights
 
 # PlayerExtensions.
 
-**RaMessage()** : Gives a Player a Message in the RemoteAdmin
+**`RaMessage(CommandSender sender, string message, bool success = true, RaCategory type = RaCategory.None)`** : Gives a player a message in the RemoteAdmin
 
-**GetAllPlayers()** : Gives all Players on the Server (or all Players with the Role)
+**`GetAllPlayers()`** : Gives all players on the server (or all players with the role)
 
-**GetPlayer()** : Gives you the Player
+**`GetPlayer()`** : Gives you the player object
 
 # Room
 
-A Object which represents a Room on the Map
+An object which represents a room on the map
 
-**Name** : The Name of the Room
+**`Name`** : The name of the room
 
-**Transform** : The Transform of the Room
+**`Transform`** : The transform of the room
 
-**Position** : The Position of the Room
+**`Position`** : The position of the room
 
-**Zone** : The [ZoneType](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums) in which the Room is
+**`Zone`** : The [ZoneType](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums) in which the room is
 
 # Player
 
-A Object which represents a Player.
+A object which represents a player.
 
-It Contains almost every component from ReferenceHub.
+It contains almost every component from `ReferenceHub`.
 
-**NickName** : The Name of the Player
+**`NickName`** : The name of the player
 
-**PlayerID** : The Playerid of the Player (The id you can see in the Remote Admin)
+**`PlayerId`** : The PlayerId of the player (The Id you can see in RemoteAdmin)
 
-**UserID** : The UserId of the Player(steam64/discord id,etc.)
+**`UserId`** : The UserId of the player (@steam, @discord, etc.)
 
-**CustomUserID** : The Second User ID Stored in the Player
+**`CustomUserId`** : A possible second id.
 
-**IpAddress** : The Ip Address of the Player
+**`IpAddress`** : The Ip address of the player
 
-**Noclip** : Can the User fly and go through walls
+**`NoClip`** : Get / Set the user into noclip
 
-**OverWatch** : Should the User stay always in Spectator
+**`OverWatch`** : Get / Set the Overwatch Status
 
-**Bypass** : Can the Player open everything without Keycard
+**`Bypass`** : Get / Set the Players Bypassmode.
 
-**GodMode** : Can the Player take Damage/Die
+**`GodMode`** : Get / Set the Players GodMode
 
-**Scale** : The Size of the Player
+**`Scale`** : Modify the size of the Player
 
-**Position** : The Position of the Player
+**`Position`** : The position of the player
 
-**RotationVector** : The Rotation Vector of the Player
+**`RotationVector`** : The rotation vector of the player
 
-**Rotation** : The Rotation of the Player
+**`Rotation`** : The rotation of the player
 
-**Health** : The Health of the Player
+**`Health`** : The health of the player
 
-**MaxHealth** : The max Hearth a Player can get (with medkits etc.)
+**`MaxHealth`** : The maximum health a player can get
 
-**ArtificialHealth** : The Extra Health of the Player (adrenaline)
+**`ArtificialHealth`** : The extra health of the Player (AP)
 
-**MaxArtificialHealth** : The max ArtificialHealth a Player can get (with adrenaline)
+**`MaxArtificialHealth`** : The maximum ArtificialHealth a player can get 
 
-**Role** : The RoleType of the Player
+**`Role`** : The RoleType of the player
 
-**Team** : The Team of the Player
+**`Team`** : The team of the player
 
-**Side** : The Side the Player is in (D-Personnels will get the Team Chaos,Scientist will get the Team MTF)
+**`Side`** : The "Side" the player is on (ClassDs are on TeamChaos, Scientists are on Team MTF)
 
-**CurRoom** : The Room where the player currently is
+**`CurRoom`** : The Room where the player currently is
 
-**Connection** : The NetworkConnection of the Player (often used by vanilla methods)
+**`Connection`** : The NetworkConnection of the player (often used by vanilla methods)
 
-**Items** : All items the Player has
+**`Items`** : All items the player has
 
-**Cuffer** : The Person who cuffed the Player (will be null if no one cuffden him and if you set it to null he will be free)
+**`Cuffer`** : The person who cuffed the player (maybe be null, if set to null, uncuffed)
 
-**Ammo5** : How Much Ammo5 has the Player
+**`Ammo5`** : How much Ammo5 has the player
 
-**Ammo7** : How Much Ammo7 has the Player
+**`Ammo7`** : How much Ammo7 has the player
 
-**Ammo9** : How Much Ammo9 has the Player
+**`Ammo9`** : How much Ammo9 has the player
 
-**Rank** : The UserGroup the player is in
+**`Rank`** : The UserGroup the player is in
 
-**GroupName** : The Name of the Group the User has
+**`GroupName`** : The name of the group the user has
 
-**RankColor** : The Color of the Rank (Note: This will not change the Permissions)
+**`RankColor`** : The color of the rank (**Note:** This will not change the permissions)
 
-**RankName** : The Name which is shown (Note: This will not change the Permissions)
+**`RankName`** : The name which is shown (**Note:** This will not change the permissions)
 
-**IsMuted** : Is the Player Muted
+**`IsMuted`** : Is the player muted
 
-**IsIntercomMuted** : Is the Player Muted in the Intercom
+**`IsIntercomMuted`** : Is the player muted in the intercom
 
-**FriendlyFire** : Is FriendlyFire Enabled on this Specific User
+**`FriendlyFire`** : Is FriendlyFire enabled for this specific user
 
-**Camera** : The Current Camera the Player use (079)
+**`Camera`** : The current camera the player uses (Scp079 only, if not null)
 
-**RotationFloat** : The Rotation float of the Player
+**`RotationFloat`** : The rotation float of the player
 
-**IsCuffed** : Is the Player cuffed?
+**`IsCuffed`** : Is the player cuffed?
 
-**IsReloading** : Is the Player reloading right now his weapons?
+**`IsReloading`** : Is the player reloading right now?
 
-**IsZooming** : Is the Player currently zooming with his weapon
+**`IsZooming`** : Is the player currently scoping
 
-**IsDead** : Is the Player Dead
+**`IsDead`** : Is the player dead
 
-**Kick()** : Kicks the Player
+**`Kick(string message)`** : Kicks the player
 
-**Ban(duration,reason)** : Bans the Player
+**`Ban(int duration, string reason)`** : Bans the player
 
-**CheckPermission(permission)** : Checks if the user has Permission example : `ev.Player.CheckPermission(ab.command)`
+**`Kill(DamageTypes.DamageType damageType = default)`** : Kills a player
 
-**GiveTextHint(message)** : Gives the Player a Text Hint on his Screen
+**`CheckPermission(string permission)`** : Checks if the user has permission _Example:_ `ev.Player.CheckPermission(ab.command)`
 
-**ClearBroadcasts()** : Clear all Broadcast the Player has currently
+**`GiveTextHint(string message, float duration = 5f)`** : Gives the player a text hint on his screen
 
-**Broadcast(time,message)** : Gives the Player a Broadcast
+**`ClearBroadcasts()** : Clear all Broadcast the Player has currently
 
-**InstantBroadcast()** : Clear all previous Broadcasts and send the broadcast instant to the Player
+**`Broadcast(ushort time, string message)`** : Sends a broadcast to the player
 
-**SendConsoleMessage(message)** : Send a Message in the Console of the Player
+**`InstantBroadcast(ushort time, string message)`** : Clear all previous broadcasts and send the broadcast instant to the player
 
-**ShowTag()** : Shows everyone the RankName the Player has
+**`SendConsoleMessage(string message, string color)`** : Send a message in the console of the player
 
-**HideTag()** : Hides for normal player the RankName the Player has
+**`ShowTag(bool global = false)`** : Shows everyone the RankName the player has
 
-**GiveItem(ItemType)** : Gives the Player a Item
+**`HideTag()`** : Hides for normal player the RankName the player has
 
-**GiveEffect([Effect](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums))** : Gives the Player a Effect
+**`GiveItem(ItemType itemType, float duration = float.NegativeInfinity, int sight = 0, int barrel = 0, int other = 0)`** : Gives the player a item
 
-**RaLogin()** : Allow the Player to open the RemoteAdmin
+**`ClearInventory()`** : Clears the players Inventory
 
-**RaLogout()** : Denied the Access to the RemoteAdmin
+**`GiveEffect(Synapse.Api.Effects effect, byte intensity = 1, float duaration = -1f)`** : Gives the player an effect
+
+**`RaLogin()`** : Allow the player to open the RemoteAdmin-Interface
+
+**`RaLogout()`** : Denies the access to the RemoteAdmin-Interface
 
 # Enums
 
