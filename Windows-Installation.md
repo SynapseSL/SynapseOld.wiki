@@ -12,4 +12,4 @@
 
 6. Start the Server and have fun!
 
-**NOTE: The Synapse Folder you placed in %appdata% contains all [configs](https://github.com/moelrobi/Synapse/wiki/Configs)**
+**NOTE: The Synapse Folder you placed in %appdata% contains all [configs](https://github.com/moelrobi/Synapse/wiki/Configs) and [Plugins](https://github.com/moelrobi/Synapse/wiki/Plugins)**
