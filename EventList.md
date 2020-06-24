@@ -188,4 +188,46 @@ ev.Role = The Role that the Player is getting assigend to.
 ```
 # ScpEvents
 
+## Scp049RecallEvent
+Invoked when Scp-049 revives someone
+
+Parameter: `(ref Scp049RecallEvent ev)`
+```
+ev.Allow = Can the Player be resurected?
+ev.Ragdoll = Gameobject of the Ragdoll that is being revived
+ev.Target = The Player that is being revived
+ev.RespawnRole = The Role the Player is getting revived to.
+ev.TargetHealth = The HP Ammount of the Player after reviving
+ev.Player = The Player that is Scp049
+```
+
+## PocketDimensionEnterEvent
+Invoked when a player gets sent to the Pocket dimension.
+
+Parameter: `(ref PocketDimensionEvent ev)`
+```
+ev.Player = The Player that got sent to the Pocket Dimension
+ev.Allow = Can the Player be sent to the Pocket Dimension?
+```
+
+## Scp106ContainmentEvent
+Invoked when Scp106 is being recontained via Femur Breaker.
+
+Parameter: `(ref Scp106ContainmentEvent ev)`
+```
+ev.Player = Scp106
+ev.Allow = Can Scp106 be recontained?
+```
+
+## Scp079GainLvlEvent
+Invoked when Scp079 Levels-Up.
+
+Parameter: `(ref Scp079GainLvlEvent ev)`
+```
+ev.Allow = Can Scp079 level up?
+ev.NewLvl = The New Level of Scp079
+ev.Player = The Player that is Scp079
+```
+
+
 # ServerEvent
