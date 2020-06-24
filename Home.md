@@ -3,9 +3,8 @@ TODO:
 2. Features
 3. Windows
 4. Linux
-5. Finish EventList
-6. Components
-7. MEC
+5. Components
+6. MEC
 
 ## General Information
 
