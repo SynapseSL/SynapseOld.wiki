@@ -1,10 +1,8 @@
 TODO:
 1. Synapse
 2. Features
-3. Windows
-4. Linux
-5. Components
-6. MEC
+3. Components
+4. MEC
 
 ## General Information
 
