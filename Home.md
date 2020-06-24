@@ -1,8 +1,7 @@
 TODO:
 1. Synapse
 2. Features
-3. Components
-4. MEC
+3. MEC
 
 ## General Information
 
