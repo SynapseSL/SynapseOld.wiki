@@ -4,9 +4,8 @@ TODO:
 3. Windows
 4. Linux
 5. Finish EventList
-6. Finish Api
-7. Components
-8. MEC
+6. Components
+7. MEC
 
 ## General Information
 
