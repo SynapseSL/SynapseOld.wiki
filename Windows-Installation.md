@@ -1,6 +1,6 @@
 # Windows
 
-1. Download the latest version from [Releases](https://github.com/moelrobi/Synapse/releases)
+1. Download the latest Synapse.zip version from [Releases](https://github.com/moelrobi/Synapse/releases)
 
 2. Decompress the zip.
 
