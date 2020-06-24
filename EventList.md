@@ -81,6 +81,111 @@ ev.Info = Hitinfos about the Hit
 ev.Attacker = The Player who attacked someone
 ev.Player = The Player who gets attacked
 ```
+## PlayerCuffedEvent
+Invoked when a Playwer is cuffed
+
+Parameter: `(ref PlayerCuffedEvent ev)`
+```
+ev.Cuffer = The Player that is cuffing
+ev.Target = The Player that is being cuffed
+ev.Allow = Allow the Cuffing of the Player
+```
+
+## PlayerEscapeEvent
+Invoked when a Player Escapes
+
+Parameter: `(ref PlayerEscapeEvent ev)`
+```
+ev.Player = The Player that escapes
+ev.Allow = Can the Player escape?
+ev.SpawnRole = The Role the Player escapes as
+ev.CufferRole = The Role that the Player was at the time of escape
+ev.IsCuffed = Is the Player cuffed?
+```
+
+## SyncDataEvent
+Invoked when Walk Data is Synchronized
+
+Parameter: `(ref SyncDataEvent ev)`
+```
+ev.Allow = Allow the Sync?
+ev.Player = The Player that Syncs
+ev.Speed = The Movment Speed
+ev.State = Is the Player Walking?
+```
+
+## PlayerReloadEvent
+Invoked when a Player reloads a weapon
+
+Parameter: `(ref PlayerReloadEvent ev)`
+```
+ev.Player = The Player that reloads a weapon
+ev.Allow = Can the Player reload?
+ev.InventorySlot = The Weapon that is being reloaded
+```
+
+## FemurEnterEvent
+Invoked when a Player enters the Femur Breaker
+
+Parameter: `(ref FemurEnterEvent ev)`
+```
+ev.Player = The Player that entered
+ev.Allow = Can the Player enter the Femur Breaker?
+ev.CloseFemur = Is the Femur Breaker Closing?
+```
+
+## DropItemEvent
+Invoked when a Player dropped an Item
+
+Parameter: `(ref DropItemEvent ev)`
+```
+ev.Player = The Player that is dropping an item
+ev.Item = The Item being dropped
+ev.Allow = Can the Player drop an item?
+```
+
+## Generator Events
+These are the Parameters used for these Events:
+  - GeneratorInsertedEvent
+  - GeneratorEjectedEvent
+  - GeneratorUnlockEvent
+  - GeneratorOpenEvent
+  - GeneratorCloseEvent
+
+```
+ev.Allow = Allow the Event?
+ev.Generator = The Generator that is being used.
+ev.Player = The Player that interacted with the Generator
+```
+
+## UseItemEvent
+Invoked when an Item is Used
+
+Parameter: `(ref UseItemEvent ev)`
+```
+ev.Player = The Player that used an Item
+ev.Allow = Allow the Usage of the Item
+```
+
+## PickupItemEvent
+Invoked when a Player picks up an item
+
+Parameter: `(ref PickupItemEvent ev)`
+```
+ev.Allow = Allow the Player to pickup the Item
+ev.Pickup = The Item that got Picked up
+ev.Player = The Player that Picked up the Item
+```
+
+## PlayerSetClassEvent
+Invoked when a Player gets a new Role.
+
+Parameter: `(ref PlayerSetClassEvent ev)`
+```
+ev.Items = A List of Items the Player gets when Spawning
+ev.Player = The Player that is getting a Class
+ev.Role = The Role that the Player is getting assigend to.
+```
 # ScpEvents
 
 # ServerEvent
