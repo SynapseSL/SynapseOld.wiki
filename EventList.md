@@ -9,6 +9,9 @@ ev.Player = The Player who used the door
 ev.Allow = Allow the player to open the door?
 ev.Door = The Door which the player tried to open
 ```
+
+***
+
 ## TeslaTriggerEvent
 Invokes when a Tesla is activated.
 
@@ -18,10 +21,16 @@ ev.Player = The Player who activated the Tesla
 ev.IsHurtRange = Is the Player in damage range
 ev.Triggerable = Can the Tesla activate?
 ```
+
+***
+
 ## WarheadDetonationEvent
 Invokes when the warhead is detonated.
 
 `No parameters required.`
+
+***
+
 # PlayerEvents
 
 ## PlayerJoinEvent
@@ -32,6 +41,9 @@ Parameter: `(ref PlayerJoinEvent ev)`
 ev.Player = The Player who joined
 ev.Nick = The nickname of the Player
 ```
+
+***
+
 ## PlayerLeaveEvent
 Invoked when a Player left the Server
 
@@ -39,6 +51,9 @@ Parameter: `(PlayerLeaveEvent ev)`
 ```
 ev.Player = Player who left the Server
 ```
+
+***
+
 ## PlayerSpeakEvent
 Invoked when a player begins to speak.
 
@@ -52,6 +67,9 @@ ev.RadioTalk = Is the User allowed to talk in the Radio Chat (Only works if the 
 ev.ScpChat = Is the User allowed to talk in the Scp Chat (Only works if the Player is a Scp)
 ev.SpectatorChat = Is the User allowed to talk in the Spectator Chat (Only works if the Player is a Spectator)
 ```
+
+***
+
 ## PlayerBanEvent
 Invoked when a player gets banned by an admin.
 
@@ -63,6 +81,9 @@ ev.Issuer = The Admin who banned a player
 ev.Duration = The duration of the Ban
 ev.Reason = The reason of the Ban
 ```
+
+***
+
 ## PlayerDeathEvent
 Invoked when a player dies
 
@@ -72,6 +93,9 @@ ev.Info = Hitinfos about the death
 ev.Killer = The Player who killed someone
 ev.Player = The Player who got killed
 ```
+
+***
+
 ## PlayerHurtEvent
 Invoked when a Player gets hurt
 
@@ -81,6 +105,9 @@ ev.Info = Hitinfos about the Hit
 ev.Attacker = The Player who attacked someone
 ev.Player = The Player who gets attacked
 ```
+
+***
+
 ## PlayerCuffedEvent
 Invoked when a Playwer is cuffed
 
@@ -90,6 +117,8 @@ ev.Cuffer = The Player that is cuffing
 ev.Target = The Player that is being cuffed
 ev.Allow = Allow the Cuffing of the Player
 ```
+
+***
 
 ## PlayerEscapeEvent
 Invoked when a Player Escapes
@@ -103,6 +132,8 @@ ev.CufferRole = The Role that the Player was at the time of escape
 ev.IsCuffed = Is the Player cuffed?
 ```
 
+***
+
 ## SyncDataEvent
 Invoked when Walk Data is Synchronized
 
@@ -114,6 +145,8 @@ ev.Speed = The Movment Speed
 ev.State = Is the Player Walking?
 ```
 
+***
+
 ## PlayerReloadEvent
 Invoked when a Player reloads a weapon
 
@@ -124,6 +157,8 @@ ev.Allow = Can the Player reload?
 ev.InventorySlot = The Weapon that is being reloaded
 ```
 
+***
+
 ## FemurEnterEvent
 Invoked when a Player enters the Femur Breaker
 
@@ -133,6 +168,8 @@ ev.Player = The Player that entered
 ev.Allow = Can the Player enter the Femur Breaker?
 ev.CloseFemur = Is the Femur Breaker Closing?
 ```
+
+***
 
 ## DropItemEvent
 Invoked when a Player dropped an Item
@@ -160,6 +197,8 @@ ev.Generator = The Generator that is being used.
 ev.Player = The Player that interacted with the Generator
 ```
 
+***
+
 ## UseItemEvent
 Invoked when an Item is Used
 
@@ -168,6 +207,8 @@ Parameter: `(ref UseItemEvent ev)`
 ev.Player = The Player that used an Item
 ev.Allow = Allow the Usage of the Item
 ```
+
+***
 
 ## PickupItemEvent
 Invoked when a Player picks up an item
@@ -179,6 +220,8 @@ ev.Pickup = The Item that got Picked up
 ev.Player = The Player that Picked up the Item
 ```
 
+***
+
 ## PlayerSetClassEvent
 Invoked when a Player gets a new Role.
 
@@ -188,6 +231,9 @@ ev.Items = A List of Items the Player gets when Spawning
 ev.Player = The Player that is getting a Class
 ev.Role = The Role that the Player is getting assigend to.
 ```
+
+***
+
 # ScpEvents
 
 ## Scp049RecallEvent
@@ -203,6 +249,8 @@ ev.TargetHealth = The HP Ammount of the Player after reviving
 ev.Player = The Player that is Scp049
 ```
 
+***
+
 ## PocketDimensionEnterEvent
 Invoked when a player gets sent to the Pocket dimension.
 
@@ -212,6 +260,8 @@ ev.Player = The Player that got sent to the Pocket Dimension
 ev.Allow = Can the Player be sent to the Pocket Dimension?
 ```
 
+***
+
 ## Scp106ContainmentEvent
 Invoked when Scp106 is being recontained via Femur Breaker.
 
@@ -220,6 +270,8 @@ Parameter: `(ref Scp106ContainmentEvent ev)`
 ev.Player = Scp106
 ev.Allow = Can Scp106 be recontained?
 ```
+
+***
 
 ## Scp079GainLvlEvent
 Invoked when Scp079 Levels-Up.
@@ -231,6 +283,8 @@ ev.NewLvl = The New Level of Scp079
 ev.Player = The Player that is Scp079
 ```
 
+***
+
 # ServerEvent
 
 ## RoundRestartEvent
@@ -238,15 +292,21 @@ Invoked when the round restarts
 
 Parameter: `No Parameter`
 
+***
+
 ## RoundEndEvent
 Invoked when the round ends
 
 Parameter: `No Parameter`
 
+***
+
 ## RoundStartEvent
 Invoked when the round starts
 
 Parameter: `No Parameter`
+
+***
 
 ## RemoteComandEvent
 Invoked when a RA (Remote Admin) Command is Entered
@@ -258,6 +318,8 @@ ev.Sender = The Sender of the Command
 ev.Command = The Command sent
 ```
 
+***
+
 ## ConsoleCommandEvent
 Invoked when a Player used the Local Console to sent a Command
 
@@ -266,6 +328,8 @@ Parameter: `(ref ConsoleCommandEvent ev)`
 ev.Command = The Command issued
 ev.Player = The Player that used the Command
 ```
+
+***
 
 ## TeamRespawnEvent
 Invoked when one team respawnes.
@@ -278,6 +342,8 @@ ev.RespawnList = A List of Players that is being respawned
 ev.UseTickets = Subtract the Tickets?
 ```
 
+***
+
 ## PreAuthenticationEvent
 Invoked when the Player PreAuthenticates.
 
@@ -288,10 +354,14 @@ ev.Request = The Authentication Request sent
 ev.UserId = The UserId who authenticated.
 ```
 
+***
+
 ## WaitingForPlayersEvent
 Invoked when the Server is WaitingForPlayers.
 
 Parameter: `No Parameter`
+
+***
 
 ## CheckRoundEndEvent
 Invoked when the Round is comming to the End.
