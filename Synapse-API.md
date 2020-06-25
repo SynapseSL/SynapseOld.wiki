@@ -38,6 +38,8 @@
 
 **`SpawnItem(ItemType itemType, float durability, Vector3 position, Quaternion rotation = default, int sight = 0, int barrel = 0, int other = 0))`** : Spawns a Item on the Map
 
+**`StartDecontamination()`** : Starts the Decontamination
+
 **`StartNuke()`** : Starts the nuke
 
 **`StopNuke()`** : Stops the nuke
