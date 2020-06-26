@@ -70,7 +70,7 @@ namespace Example
             }
         }
 
-        //A Method which will activate when the Components get Removed (player leave)
+        //A Method which will activate when the Components get Removed (player leave in this case most likely)
         public void OnDestroy()
         {
             Log.Info($"My Awesome Component from Player : {this.gameObject.GetPlayer().NickName} was removed D:");
