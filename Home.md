@@ -8,13 +8,13 @@ TODO:
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
+* **[SynapsePatcher](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 
 ## Hosting Guides
 
 * **Installation:**
     * **[Windows](https://github.com/moelrobi/Synapse/wiki/Windows-Installation)**
     * **[Linux](https://github.com/moelrobi/Synapse/wiki/Linux-Installation)**
-    * **[Create your own Assembly-CSharp](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 * **[Plugins](https://github.com/moelrobi/Synapse/wiki/Plugins)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Configs)**
 * **[Commands](https://github.com/moelrobi/Synapse/wiki/Synapse-Commands)**
