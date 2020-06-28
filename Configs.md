@@ -34,7 +34,7 @@ There are three types of groups:
 You can also inherit a group. Just add `inheritance: ` and list the groups like the permissions.
 
 **Attention!**
-Inheritance works **only** upwards, meaning in the example below the Group `northwood` cant inherit of `admin` or `owner` but not `user`
+Inheritance works **only** upwards, meaning in the example below the Group `northwood` cant inherit of `admin` or `owner` but of `user`
 
 The Permission `.*` is a wildcard for all permissions.
 
