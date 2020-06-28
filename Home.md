@@ -8,7 +8,7 @@ TODO:
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
 * **[Features](https://github.com/moelrobi/Synapse/wiki/Features)**
-* **[SynapsePatcher](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
+* **[Synapse Patcher](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 
 ## Hosting Guides
 
