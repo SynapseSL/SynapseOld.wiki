@@ -25,3 +25,5 @@
 * **[Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony)**
 * **[Components](https://github.com/moelrobi/Synapse/wiki/Components)**
 * **[MEC](https://github.com/moelrobi/Synapse/wiki/MEC)**
+
+### [Home](https://github.com/moelrobi/Synapse/wiki)
