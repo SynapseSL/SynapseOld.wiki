@@ -1,7 +1,6 @@
 TODO:
-1. Features
-2. MEC
-3. Document Jail
+1. MEC
+2. Document Jail
 
 ## General Information
 
