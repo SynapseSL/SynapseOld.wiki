@@ -2,7 +2,7 @@ TODO:
 1. Synapse
 2. Features
 3. MEC
-4. Add Jail back into API
+4. Document Jail
 
 ## General Information
 
