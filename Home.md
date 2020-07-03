@@ -26,6 +26,6 @@ TODO:
 * **[EventList](https://github.com/moelrobi/Synapse/wiki/EventList)**
 * **[Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin)**
 * **[API](https://github.com/moelrobi/Synapse/wiki/Synapse-API)**
+* **[MEC](https://github.com/moelrobi/Synapse/wiki/MEC)**
 * **[Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony)**
 * **[Components](https://github.com/moelrobi/Synapse/wiki/Components)**
-* **[MEC](https://github.com/moelrobi/Synapse/wiki/MEC)**
