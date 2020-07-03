@@ -4,7 +4,7 @@ Install an [SCP:SL Dedicated Server](https://steamdb.info/app/996560/) with Syna
 
 Follow the guide in the wiki [how to create the required Assemblies](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)
 
-Add the `Synapse.dll` to your project. (Please note that it is recomended to include the `Assembly-CSharp-Synapse-publicized.dll` for most Applications.)
+Add the `Synapse.dll` to your project. (Please note that it is recomended to include the `Assembly-CSharp-Synapse-publicized.dll` for most Applications and allow unsafe code in your project.)
 
 Create a Class which inherit from Synapse.Plugin and override `void OnEnable()` and `string GetName` to the Class.
 
