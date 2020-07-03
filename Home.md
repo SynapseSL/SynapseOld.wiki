@@ -1,8 +1,7 @@
 TODO:
-1. Synapse
-2. Features
-3. MEC
-4. Document Jail
+1. Features
+2. MEC
+3. Document Jail
 
 ## General Information
 
