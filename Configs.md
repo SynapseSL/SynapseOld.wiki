@@ -13,7 +13,7 @@ These are the default configs for Synapse
 | :-------------: | :---------: | :---------: | :------ |
 | synapse_femur | int | 1 | How Many Persons are needed to contain Larry. |
 | synapse_remote_keycard | Boolean | False | Can a Player open a door without need of equip his Keycard |
-| synapse_join_broadcast | String | Empty | The Broadcast Message a Player gets when he first joins |
+| synapse_join_broadcast | String | Empty | The Broadcast Message a Player gets when he joins |
 | synapse_join_texthint | String | Empty | A Message in the middle of the Screen which gets a Player when he joins  |
 
 Example on a (only Synapse related) Config.yml:
