@@ -64,8 +64,28 @@
 
 **`GetPlayer()`** : Gives you the player object
 
-# Room
+# Jail
+An object which contains Information about the Jail State of a Player
 
+**`IsJailed`** : Is the Player currently in Jail?
+
+**`Player`** : The [Player object](https://github.com/moelrobi/Synapse/wiki/Synapse-API#player) which are Jailed (or not Jailed)
+
+**`Admin`** : The [Player object](https://github.com/moelrobi/Synapse/wiki/Synapse-API#player) of the Admin which Jailed the Player
+
+**`Role`** : The Role the Player will get after he gets Unjailed
+
+**`Position`** : The Position the Player will get after he gets Unjailed
+
+**`Items`** : The Items the Player will get after he gets Unjailed
+
+**`Health`** : The Health the Player will get after he gets Unjailed
+
+**`DoJail`** : Jails the Player
+
+**`UnJail`** : Unjails the Player
+
+# Room
 An object which represents a room on the map
 
 **`Name`** : The name of the room
@@ -159,6 +179,8 @@ It contains almost every component from `ReferenceHub`.
 **`IsZooming`** : Is the player currently scoping
 
 **`IsDead`** : Is the player dead
+
+**`Jail`** : The [Jail object](https://github.com/moelrobi/Synapse/wiki/Synapse-API#jail) of the Player
 
 **`Kick(string message)`** : Kicks the player
 
