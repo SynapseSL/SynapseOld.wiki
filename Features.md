@@ -8,5 +8,6 @@ All Features of Synapse:
 * Permission System
 * A remote keycard system out of the box
 * A Config for the Femur breaker how many persons are required
+* A Config for Join Messages
 * Many Events
 * An easy to understand and good documented API
