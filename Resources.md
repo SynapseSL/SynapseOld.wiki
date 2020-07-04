@@ -21,3 +21,15 @@
 | 15  | Facility Guard             | 100  |
 | 16  | SCP-939-53                 | 2200 |
 | 17  | SCP-939-89                 | 2200 |
+
+# Items
+| ItemID | ItemName | Category |
+| :-: | :------------------------: | :--: |
+| 0   | KeycardJanitor             | Keycard |
+| 1   | KeycardScientist           | Keycard |
+| 2   | KeycardScientistMajor      | Keycard |
+| 3   | KeycardZoneManager         | Keycard |
+| 4   | KeycardGuard               | Keycard |
+| 5   | KeycardSeniorGuard         | Keycard |
+| 6   | KeycardContainmentEngineer | Keycard |
+| 7   | KeycardNTFLieutenant       | Keycard |
