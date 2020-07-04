@@ -22,6 +22,11 @@
 | 16  | SCP-939-53                 | 2200 |
 | 17  | SCP-939-89                 | 2200 |
 
+# Teams
+| TeamID | TeamName | Roles in the Team |
+| :-: | :------------------------: | :--------: |
+
+
 # Items
 | ItemID | ItemName | Category | Category ID |
 | :-: | :------------------------: | :--------: | :-: |
