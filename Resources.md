@@ -23,13 +23,20 @@
 | 17  | SCP-939-89                 | 2200 |
 
 # Items
-| ItemID | ItemName | Category |
-| :-: | :------------------------: | :--: |
-| 0   | KeycardJanitor             | Keycard |
-| 1   | KeycardScientist           | Keycard |
-| 2   | KeycardScientistMajor      | Keycard |
-| 3   | KeycardZoneManager         | Keycard |
-| 4   | KeycardGuard               | Keycard |
-| 5   | KeycardSeniorGuard         | Keycard |
-| 6   | KeycardContainmentEngineer | Keycard |
-| 7   | KeycardNTFLieutenant       | Keycard |
+| ItemID | ItemName | Category | Category ID |
+| :-: | :------------------------: | :-----: | :-: |
+| 0   | KeycardJanitor             | Keycard | 1   |
+| 1   | KeycardScientist           | Keycard | 1   |
+| 2   | KeycardScientistMajor      | Keycard | 1   |
+| 3   | KeycardZoneManager         | Keycard | 1   |
+| 4   | KeycardGuard               | Keycard | 1   |
+| 5   | KeycardSeniorGuard         | Keycard | 1   |
+| 6   | KeycardContainmentEngineer | Keycard | 1   |
+| 7   | KeycardNTFLieutenant       | Keycard | 1   |
+| 8   | KeycardNTFCommander        | Keycard | 1   |
+| 9   | KeycardFacilityManager     | Keycard | 1   |
+| 10  | KeycardChaosInsurgency     | Keycard | 1   |
+| 11  | KeycardO5                  | Keycard | 1   |
+| 12  | Radio                      | Radio   | 3   |
+| 13  | GunCOM15                   | Weapon  | 4   |
+| 14  | Medkit                     | Medical | 2   |
