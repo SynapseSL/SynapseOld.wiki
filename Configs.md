@@ -15,7 +15,7 @@ These are the default configs for Synapse
 | synapse_remote_keycard | Boolean | False | Can a Player open a door without need of equip his Keycard |
 | synapse_join_broadcast | String | Empty | The Broadcast Message a Player gets when he joins |
 | synapse_join_texthint | String | Empty | A Message in the middle of the Screen which gets a Player when he joins  |
-| synapse_join_duration | UShort | 5 | How lowng should the 2 Join Messages appear |
+| synapse_join_duration | UShort | 5 | How long should the 2 Join Messages appear |
 
 Example on a (only Synapse related) Config.yml:
 
