@@ -1,7 +1,7 @@
 *Here are some useful Resources that you sometimes will need for developing or configuring a plugin!*
 
 # Roles
-| RoleID | Role Name | Health | [Team] |
+| RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
 | :-: | :------------------------: | :--: | :-: |
 | 0   | Scp-173                    | 3200 | SCP |
 | 1   | Class-D Personnel          | 100  | CDP |
