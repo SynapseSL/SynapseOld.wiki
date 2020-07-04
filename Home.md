@@ -1,7 +1,6 @@
 TODO:
 1. MEC
-2. Document Jail
-3. Resources
+2. Resources
 
 ## General Information
 
