@@ -102,6 +102,8 @@ A object which represents a player.
 
 It contains almost every component from `ReferenceHub`.
 
+**`CommandSender`** : The CommandSender object of the Player
+
 **`NickName`** : The name of the player
 
 **`PlayerId`** : The PlayerId of the player (The Id you can see in RemoteAdmin)
@@ -199,6 +201,8 @@ It contains almost every component from `ReferenceHub`.
 **`InstantBroadcast(ushort time, string message)`** : Clear all previous broadcasts and send the broadcast instant to the player
 
 **`SendConsoleMessage(string message, string color)`** : Send a message in the console of the player
+
+**`SendRAConsoleMessage(string message, bool success = true, RaCategory type = RaCategory.None)`** : Sends a message in the Text based Remote Admin of the Player
 
 **`ShowTag(bool global = false)`** : Shows everyone the RankName the player has
 
