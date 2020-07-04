@@ -148,8 +148,6 @@ It contains almost every component from `ReferenceHub`.
 
 **`IsIntercomMuted`** : Is the player muted in the intercom
 
-**`FriendlyFire`** : Is FriendlyFire enabled for this specific user
-
 **`Camera`** : The current camera the player uses (Scp079 only, if not null)
 
 **`RotationFloat`** : The rotation float of the player
