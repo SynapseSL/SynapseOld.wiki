@@ -1,6 +1,3 @@
-TODO:
-1. MEC
-
 ## General Information
 
 * **[Synapse](https://github.com/moelrobi/Synapse/wiki/Synapse)**
