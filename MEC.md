@@ -59,7 +59,7 @@ namespace Example
 }
 ```
 
-As you see this `Log.Info("Hello");` will no be called each 5 seconds.If we want to stop that we can use `yield break;` or store the Coroutine in `List<CoroutineHandle>` when we start it and Kill it later with `Timing.KillCoroutines(List<CoroutineHandle>);`
+As you see this `Log.Info("Hello");` will now be called each 5 seconds.If we want to stop that we can use `yield break;` or store the Coroutine in `List<CoroutineHandle>` when we start it and Kill it later with `Timing.KillCoroutines(List<CoroutineHandle>);`
 
 ### Example for `yield break;`:
 ```csharp
