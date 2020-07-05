@@ -1,6 +1,5 @@
 TODO:
 1. MEC
-2. Resources
 
 ## General Information
 
