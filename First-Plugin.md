@@ -2,7 +2,7 @@
 
 Install an [SCP:SL Dedicated Server](https://steamdb.info/app/996560/) with Synapse so you can test your plugins and have all required files.
 
-Follow the guide in the wiki [how to create the required Assemblies](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)
+Follow the guide in the wiki [how to create the required Assemblies](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher) or just [download](https://github.com/moelrobi/Synapse/releases/download/v.1.0-beta/SynapseModLoader.zip) the already publicised Assemblie
 
 Add the `Synapse.dll` to your project. (Please note that it is recomended to include the `Assembly-CSharp-Synapse-publicized.dll` for most Applications and allow unsafe code in your project.)
 
