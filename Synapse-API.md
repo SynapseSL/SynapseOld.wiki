@@ -218,6 +218,8 @@ It contains almost every component from `ReferenceHub`.
 
 **`RaLogout()`** : Denies the access to the RemoteAdmin-Interface
 
+**`Hurt()`** : Hurts the Player
+
 # Enums
 
 * ***RaCategory***
