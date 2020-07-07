@@ -218,7 +218,7 @@ It contains almost every component from `ReferenceHub`.
 
 **`RaLogout()`** : Denies the access to the RemoteAdmin-Interface
 
-**`Hurt()`** : Hurts the Player
+**`Hurt(int amount, DamageTypes.DamageType damagetype = default,Player attacker = null)`** : Hurts the Player
 
 # Enums
 
