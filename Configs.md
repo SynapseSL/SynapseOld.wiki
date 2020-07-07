@@ -26,6 +26,7 @@ synapse_remote_keycard: true
 synapse_join_broadcast: <color=blue>Welcome to my Server!</color>
 synapse_join_texthint: <pos=75%>The best Scp:Sl Server :D</pos>
 synapse_join_duration: 10
+synapse_speakingscps: [ 0,3,5,7,9,10,16,17 ]
 ```
 
 ## permissions.yml
