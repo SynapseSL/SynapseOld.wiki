@@ -16,7 +16,7 @@ These are the default configs for Synapse
 | synapse_join_broadcast | String | Empty | The Broadcast Message a Player gets when he joins |
 | synapse_join_texthint | String | Empty | A Message in the middle of the Screen which gets a Player when he joins  |
 | synapse_join_duration | UShort | 5 | How long should the 2 Join Messages appear |
-| synapse_speakingscps | Integer List | [ 16,17 ] | Which Scps can speak with Humans ([List of RoleID](https://github.com/moelrobi/Synapse/wiki/Resources#roles)) |
+| synapse_speakingscps | Integer List | [ 16,17 ] | Which Scps can speak with Humans [List of RoleID](https://github.com/moelrobi/Synapse/wiki/Resources#roles) `Note:Scp939 can always speak` |
 
 Example on a (only Synapse related) Config.yml:
 
