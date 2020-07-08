@@ -1,5 +1,6 @@
 ## Latest
 + added NameTracking Config
++ added Startup config to allow changing the Synapse installation location
 
 ## v.1.1-Beta:
 + Translation now Supports `\n`
