@@ -1,4 +1,6 @@
-## Next Update:
+## Lates
+
+## v.1.1-Beta:
 * RemoteKeyCard works
 * PickupItem bug fixed
 * Permission Error fixed when a user has only a ServerGroup and no Permission Group
