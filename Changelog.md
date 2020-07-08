@@ -1,4 +1,5 @@
 ## Latest
++ added NameTracking Config
 
 ## v.1.1-Beta:
 + Translation now Supports `\n`
