@@ -1,11 +1,11 @@
 ## Latest
 
 ## v.1.1-Beta:
-* RemoteKeyCard works
-* PickupItem bug fixed
-* Permission Error fixed when a user has only a ServerGroup and no Permission Group
-* Translation now Support \n
-* Player.Hurt()
-* added Speaking Scp Config
-* added ev.Item to UseItemEvent
-* fixed ServerName bug that Synapse was visible
++ Translation now Supports `\n`
++ added Player.Hurt()
++ added Speaking Scps Configs
++ added ev.Item to UseItemEvent
+* Color of Synapse in the ServerName is now invisible
+- Pickup bug fixed
+- Remote KeyCard bug fixed
+- Permission bug fixed
