@@ -17,6 +17,7 @@ These are the default configs for Synapse
 | synapse_join_texthint | String | Empty | A Message in the middle of the Screen which gets a Player when he joins  |
 | synapse_join_duration | UShort | 5 | How long should the 2 Join Messages appear |
 | synapse_speakingscps | Integer List | [ 16,17 ] | Which Scps can speak with Humans [List of RoleID](https://github.com/moelrobi/Synapse/wiki/Resources#roles) `Note:Scp939 can always speak` |
+| synapse_nametracking | Boolean | true | If set to true your Server is marked as Synapse Server |
 
 Example on a (only Synapse related) Config.yml:
 
@@ -27,6 +28,7 @@ synapse_join_broadcast: <color=blue>Welcome to my Server!</color>
 synapse_join_texthint: <pos=75%>The best Scp:Sl Server :D</pos>
 synapse_join_duration: 10
 synapse_speakingscps: [ 0,3,5,7,9,10,16,17 ]
+synapse_nametracking: true
 ```
 
 ## permissions.yml
