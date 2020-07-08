@@ -1,4 +1,4 @@
-## Lates
+## Latest
 
 ## v.1.1-Beta:
 * RemoteKeyCard works
