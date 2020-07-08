@@ -8,6 +8,8 @@ This is the main Server Config for Synapse and most Plugins.
 
 You **need** to add the configuration on your own. These are **not** added by Synapse.
 
+You can use `default` as config for the default value
+
 These are the default configs for Synapse
 | Config        | Type | Default | Description
 | :-------------: | :---------: | :---------: | :------ |
@@ -28,7 +30,7 @@ synapse_join_broadcast: <color=blue>Welcome to my Server!</color>
 synapse_join_texthint: <pos=75%>The best Scp:Sl Server :D</pos>
 synapse_join_duration: 10
 synapse_speakingscps: [ 0,3,5,7,9,10,16,17 ]
-synapse_nametracking: true
+synapse_nametracking: default
 ```
 
 ## permissions.yml
