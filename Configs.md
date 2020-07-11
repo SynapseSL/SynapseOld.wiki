@@ -84,4 +84,4 @@ Just change the line you want, the plugin (should, if supported by the plugin au
 ## SynapseStart-config.yml
 This Config is special. It is not placed in the ServerConfig Directory but in your serverfiles in the same Directory than localadmin and SCPSL.exe.
 
-In this config should be already the Line `synapse_installation: default` you can change the `default` to an other Path to change the installation path of Synapse
+In this config should be already the Line `synapse_installation: default` you can change the `default` to an other Path to change the installation path of Synapse but in this path must Synapse already be placed.
