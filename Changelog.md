@@ -1,25 +1,28 @@
 ## Latest
 ```
-+ added Player.SendToServer(ushort port)
-+ added PlayerExtensions.GetAllPlayers(this Team team)
++ Player.SendToServer(ushort port)
++ PlayerExtensions.GetAllPlayers(this Team team)
 ```
 
 ## v.1.2-Beta
 ```
-+ added NameTracking Config
-+ added Startup config to allow changing the Synapse installation location
-+ added PlayerSetGroup Event
++ NameTracking Config
++ Startup config to allow changing the Synapse installation location
++ PlayerSetGroup Event
+
 * Removed all refs from all Events
 ```
 
 ## v.1.1-Beta:
 ```
 + Translation now Supports `\n`
-+ added Player.Hurt()
-+ added Speaking Scps Configs
-+ added ev.Item to UseItemEvent
++ Player.Hurt()
++ Speaking Scps Configs
++ ev.Item in UseItemEvent
+
 * Color of Synapse in the ServerName is now invisible
-- Pickup bug fixed
-- Remote KeyCard bug fixed
-- Permission bug fixed
+
+- Pickup bug
+- Remote KeyCard bug
+- Permission bug
 ```
