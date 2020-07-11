@@ -2,6 +2,7 @@
 + added NameTracking Config
 + added Startup config to allow changing the Synapse installation location
 + added PlayerSetGroup Event
+* Removed all refs from all Events
 
 ## v.1.1-Beta:
 + Translation now Supports `\n`
