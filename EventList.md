@@ -3,7 +3,7 @@
 ## DoorInteractEvent
 Invokes when a Player presses use on a door.
 
-Parameters: `(ref DoorInteractEvent ev)`
+Parameters: `(DoorInteractEvent ev)`
 ```
 ev.Player = The Player who used the door
 ev.Allow = Allow the player to open the door?
@@ -15,7 +15,7 @@ ev.Door = The Door which the player tried to open
 ## TeslaTriggerEvent
 Invokes when a Tesla is activated.
 
-Parameter: `(ref TeslaTriggerEvent ev)`
+Parameter: `(TeslaTriggerEvent ev)`
 ```
 ev.Player = The Player who activated the Tesla
 ev.IsHurtRange = Is the Player in damage range
@@ -36,7 +36,7 @@ Invokes when the warhead is detonated.
 ## PlayerJoinEvent
 Invoked when a player joined the Server
 
-Parameter: `(ref PlayerJoinEvent ev)`
+Parameter: `(PlayerJoinEvent ev)`
 ```
 ev.Player = The Player who joined
 ev.Nick = The nickname of the Player
@@ -57,7 +57,7 @@ ev.Player = Player who left the Server
 ## PlayerSpeakEvent
 Invoked when a player begins to speak.
 
-Parameter: `(ref PlayerSpeakEvent ev)`
+Parameter: `(PlayerSpeakEvent ev)`
 ```
 ev.Player = The Player who speaks
 ev.DissonanceUserSetup = The Voice setup class for the player
@@ -73,7 +73,7 @@ ev.SpectatorChat = Is the User allowed to talk in the Spectator Chat (Only works
 ## PlayerBanEvent
 Invoked when a player gets banned by an admin.
 
-Parameter: `(ref PlayerBanEvent ev)`
+Parameter: `(PlayerBanEvent ev)`
 ```
 ev.Allowed = Can the Player be banned?
 ev.BannedPlayer = The Player who got banned
@@ -99,7 +99,7 @@ ev.Player = The Player who got killed
 ## PlayerHurtEvent
 Invoked when a Player gets hurt
 
-Parameter: `(ref PlayerHurtEvent ev)`
+Parameter: `(PlayerHurtEvent ev)`
 ```
 ev.Info = Hitinfos about the Hit
 ev.Attacker = The Player who attacked someone
@@ -111,7 +111,7 @@ ev.Player = The Player who gets attacked
 ## PlayerCuffedEvent
 Invoked when a Playwer is cuffed
 
-Parameter: `(ref PlayerCuffedEvent ev)`
+Parameter: `(PlayerCuffedEvent ev)`
 ```
 ev.Cuffer = The Player that is cuffing
 ev.Target = The Player that is being cuffed
@@ -123,7 +123,7 @@ ev.Allow = Allow the Cuffing of the Player
 ## PlayerEscapeEvent
 Invoked when a Player Escapes
 
-Parameter: `(ref PlayerEscapeEvent ev)`
+Parameter: `(PlayerEscapeEvent ev)`
 ```
 ev.Player = The Player that escapes
 ev.Allow = Can the Player escape?
@@ -137,7 +137,7 @@ ev.IsCuffed = Is the Player cuffed?
 ## SyncDataEvent
 Invoked when Walk Data is Synchronized
 
-Parameter: `(ref SyncDataEvent ev)`
+Parameter: `(SyncDataEvent ev)`
 ```
 ev.Allow = Allow the Sync?
 ev.Player = The Player that Syncs
@@ -150,7 +150,7 @@ ev.State = Is the Player Walking?
 ## PlayerReloadEvent
 Invoked when a Player reloads a weapon
 
-Parameter: `(ref PlayerReloadEvent ev)`
+Parameter: `(PlayerReloadEvent ev)`
 ```
 ev.Player = The Player that reloads a weapon
 ev.Allow = Can the Player reload?
@@ -162,7 +162,7 @@ ev.InventorySlot = The Weapon that is being reloaded
 ## FemurEnterEvent
 Invoked when a Player enters the Femur Breaker
 
-Parameter: `(ref FemurEnterEvent ev)`
+Parameter: `(FemurEnterEvent ev)`
 ```
 ev.Player = The Player that entered
 ev.Allow = Can the Player enter the Femur Breaker?
@@ -174,7 +174,7 @@ ev.CloseFemur = Is the Femur Breaker Closing?
 ## DropItemEvent
 Invoked when a Player dropped an Item
 
-Parameter: `(ref DropItemEvent ev)`
+Parameter: `(DropItemEvent ev)`
 ```
 ev.Player = The Player that is dropping an item
 ev.Item = The Item being dropped
@@ -189,7 +189,7 @@ These are the Parameters used for these Events:
   - GeneratorOpenEvent
   - GeneratorCloseEvent
 
-Paramater: `(ref GeneratorEvent ev)`
+Paramater: `(GeneratorEvent ev)`
 
 ```
 ev.Allow = Allow the Event?
@@ -202,7 +202,7 @@ ev.Player = The Player that interacted with the Generator
 ## UseItemEvent
 Invoked when an Item is Used
 
-Parameter: `(ref UseItemEvent ev)`
+Parameter: `(UseItemEvent ev)`
 ```
 ev.Player = The Player that used an Item
 ev.Allow = Allow the Usage of the Item
@@ -213,7 +213,7 @@ ev.Allow = Allow the Usage of the Item
 ## PickupItemEvent
 Invoked when a Player picks up an item
 
-Parameter: `(ref PickupItemEvent ev)`
+Parameter: `(PickupItemEvent ev)`
 ```
 ev.Allow = Allow the Player to pickup the Item
 ev.Pickup = The Item that got Picked up
@@ -225,11 +225,26 @@ ev.Player = The Player that Picked up the Item
 ## PlayerSetClassEvent
 Invoked when a Player gets a new Role.
 
-Parameter: `(ref PlayerSetClassEvent ev)`
+Parameter: `(PlayerSetClassEvent ev)`
 ```
 ev.Items = A List of Items the Player gets when Spawning
 ev.Player = The Player that is getting a Class
 ev.Role = The Role that the Player is getting assigend to.
+```
+
+***
+
+## PlayerSetGroupEvent
+Invoked when a Player gets a ServerGroup.
+
+Parameter: `(PlayerSetGroupEvent ev)`
+```
+ev.Player = The Player that is getting a Group
+ev.ByAdmin = Is The Role given by a Admin?
+ev.Group = The Group the Player will get
+ev.RaAcces = Gets the Player acces to the RemoteAdmin?
+ev.Showtag = After getting the Group should the Badge be shown?
+ev.Allow = Is the Player allow to get this Grou
 ```
 
 ***
@@ -239,7 +254,7 @@ ev.Role = The Role that the Player is getting assigend to.
 ## Scp049RecallEvent
 Invoked when Scp-049 revives someone
 
-Parameter: `(ref Scp049RecallEvent ev)`
+Parameter: `(Scp049RecallEvent ev)`
 ```
 ev.Allow = Can the Player be resurected?
 ev.Ragdoll = Gameobject of the Ragdoll that is being revived
@@ -254,7 +269,7 @@ ev.Player = The Player that is Scp049
 ## PocketDimensionEnterEvent
 Invoked when a player gets sent to the Pocket dimension.
 
-Parameter: `(ref PocketDimensionEvent ev)`
+Parameter: `(PocketDimensionEvent ev)`
 ```
 ev.Player = The Player that got sent to the Pocket Dimension
 ev.Allow = Can the Player be sent to the Pocket Dimension?
@@ -265,7 +280,7 @@ ev.Allow = Can the Player be sent to the Pocket Dimension?
 ## Scp106ContainmentEvent
 Invoked when Scp106 is being recontained via Femur Breaker.
 
-Parameter: `(ref Scp106ContainmentEvent ev)`
+Parameter: `(Scp106ContainmentEvent ev)`
 ```
 ev.Player = Scp106
 ev.Allow = Can Scp106 be recontained?
@@ -276,7 +291,7 @@ ev.Allow = Can Scp106 be recontained?
 ## Scp079GainLvlEvent
 Invoked when Scp079 Levels-Up.
 
-Parameter: `(ref Scp079GainLvlEvent ev)`
+Parameter: `(Scp079GainLvlEvent ev)`
 ```
 ev.Allow = Can Scp079 level up?
 ev.NewLvl = The New Level of Scp079
@@ -311,7 +326,7 @@ Parameter: `No Parameter`
 ## RemoteComandEvent
 Invoked when a RA (Remote Admin) Command is Entered
 
-Parameter: `(ref RemoteCommandEvent ev)`
+Parameter: `(RemoteCommandEvent ev)`
 ```
 ev.Allow = Allow the Command to be used.
 ev.Sender = The Sender of the Command
@@ -323,7 +338,7 @@ ev.Command = The Command sent
 ## ConsoleCommandEvent
 Invoked when a Player used the Local Console to sent a Command
 
-Parameter: `(ref ConsoleCommandEvent ev)`
+Parameter: `(ConsoleCommandEvent ev)`
 ```
 ev.Command = The Command issued
 ev.Player = The Player that used the Command
@@ -334,7 +349,7 @@ ev.Player = The Player that used the Command
 ## TeamRespawnEvent
 Invoked when one team respawnes.
 
-Parameter: `(ref TeamRespawnEvent ev)`
+Parameter: `(TeamRespawnEvent ev)`
 ```
 ev.Allow = Allow the team to respawn?
 ev.IsChaos = Is the Respawning Team CI or MTF?
@@ -344,10 +359,11 @@ ev.UseTickets = Subtract the Tickets?
 
 ***
 
+
 ## PreAuthenticationEvent
 Invoked when the Player PreAuthenticates.
 
-Parameter: `(ref PreAuthenticationEvent ev)`
+Parameter: `(PreAuthenticationEvent ev)`
 ```
 ev.Allow = Allow the User to Connect?
 ev.Request = The Authentication Request sent
@@ -366,7 +382,7 @@ Parameter: `No Parameter`
 ## CheckRoundEndEvent
 Invoked when the Round is comming to the End.
 
-Parameter: `(ref CheckRoundEndEvent ev)`
+Parameter: `(CheckRoundEndEvent ev)`
 ```
 ev.Allow = Allow the Round to End
 ev.ForceEnd = Force the Round to End, even if no winner is detement
