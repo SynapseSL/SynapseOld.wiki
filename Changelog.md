@@ -1,5 +1,6 @@
 ## Latest
 + added Player.SendToServer()
++ added PlayerExtensions.GetAllPlayers(this Team team)
 
 ## v.1.2-Beta
 + added NameTracking Config
