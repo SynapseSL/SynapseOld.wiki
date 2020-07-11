@@ -1,6 +1,9 @@
 *Here are some useful Resources that you sometimes will need for developing or configuring a plugin!*
+
 [Roles](https://github.com/moelrobi/Synapse/wiki/Resources#roles)
+
 [Teams](https://github.com/moelrobi/Synapse/wiki/Resources#teams)
+
 [Items](https://github.com/moelrobi/Synapse/wiki/Resources#items)
 
 # Roles
