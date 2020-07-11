@@ -1,5 +1,5 @@
 ## Latest
-+ added Player.SendToServer
++ added Player.SendToServer()
 
 ## v.1.2-Beta
 + added NameTracking Config
