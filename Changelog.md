@@ -15,7 +15,7 @@
 
 ## v.1.1-Beta:
 ```
-+ Translation now Supports `\n`
++ Translation now Supports \n
 + Player.Hurt()
 + Speaking Scps Configs
 + ev.Item in UseItemEvent
