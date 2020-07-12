@@ -2,6 +2,7 @@
 ```
 + Player.SendToServer(ushort port)
 + PlayerExtensions.GetAllPlayers(this Team team)
++ Player.Permission
 ```
 
 ## v.1.2-Beta
