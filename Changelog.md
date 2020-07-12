@@ -3,6 +3,8 @@
 + Player.SendToServer(ushort port)
 + PlayerExtensions.GetAllPlayers(this Team team)
 + Player.Permission
+
+- PlayerSetgroupEvent
 ```
 
 ## v.1.2-Beta
