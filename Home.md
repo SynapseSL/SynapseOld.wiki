@@ -5,6 +5,7 @@
 * **[Synapse Patcher](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher)**
 * **[Resources](https://github.com/moelrobi/Synapse/wiki/Resources)**
 * **[Changelog](https://github.com/moelrobi/Synapse/wiki/Changelog)**
+* **[Plugins](https://github.com/topics/scpsl-synapse)**
 
 ## Hosting Guides
 
