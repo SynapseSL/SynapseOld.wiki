@@ -4,7 +4,11 @@
 + PlayerExtensions.GetAllPlayers(this Team team)
 + Player.Permission
 
+* Optimized PermissionReader a little
+
+- RaLogin() Permission bug
 - PlayerSetgroupEvent
+- NullException in Player.Rank
 ```
 
 ## v.1.2-Beta
