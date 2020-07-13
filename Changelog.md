@@ -1,4 +1,6 @@
 ## Latest
+
+## v.1.3-Beta
 ```
 + Player.SendToServer(ushort port)
 + PlayerExtensions.GetAllPlayers(this Team team)
