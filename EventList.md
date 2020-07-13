@@ -249,6 +249,18 @@ ev.Allow = Is the Player allow to get this Grou
 
 ***
 
+## PlayerTagEvent
+Invoked when a player request to hide/show his tag/badge
+
+Parameter: `(PlayerTagEvent ev)`
+```
+ev.Player = The Player that request to show/hide his tag/badge
+ev.ShowTag = Is the Request to show his tag/badge
+ev.Allow = Is the Player allow to show/hide his tag/badge
+```
+
+***
+
 # ScpEvents
 
 ## Scp049RecallEvent
