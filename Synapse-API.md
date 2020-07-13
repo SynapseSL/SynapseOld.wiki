@@ -160,6 +160,8 @@ It contains almost every component from `ReferenceHub`.
 
 **`Rank`** : The UserGroup the player is in
 
+**`Permission`** : The Permission of the User
+
 **`GroupName`** : The name of the group the user has
 
 **`RankColor`** : The color of the rank (**Note:** This will not change the permissions)
@@ -219,6 +221,8 @@ It contains almost every component from `ReferenceHub`.
 **`RaLogout()`** : Denies the access to the RemoteAdmin-Interface
 
 **`Hurt(int amount, DamageTypes.DamageType damagetype = default,Player attacker = null)`** : Hurts the Player
+
+**`SendToServer(ushort port)`** : Sends the Player to a server in the same Network with this port(if such a server not exist he will be disconnected)
 
 # Enums
 
