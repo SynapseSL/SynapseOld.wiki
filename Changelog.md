@@ -1,4 +1,46 @@
 ## Latest
+```
++ Player.Drop()
++ static class Decontamination
++ Decontamination.Controller
++ Decontamination.IsDecontaminationDisabled
++ Decontamination.StartDecontamination
++ static class Round
++ Round.RoundLenght
++ Round.StartedTime
++ Round.IsStarted
++ Round.IsLocked
++ Round.Escaped_Ds
++ Round.Escaped_Scientists
++ Round.Kills_by_Scps
++ Round.Changed_into_Zombies
++ Round.IsLobbyLocked
++ Round.Restart()
++ Round.Start()
++ static class Warhead
++ Warhead.Controller
++ Warhead.NukesitePanel
++ Warhead.LeverStatus
++ Warhead.DetonationTimer
++ Warhead.IsNukeDetonated
++ Warhead.IsNukeInProgress
++ Warhead.StartNuke()
++ Warhead.StopNuke()
++ Warhead.DetonateNuke()
++ Warhead.Shake()
++ added static class Server
++ Server.Host
++ Server.Name
++ Server.Port
++ Server.SendSpawnMessage
++ Server.Broadcast
++ Server.BanPlayer
++ Server.Console
++ Server.GetMethodHash()
+
+* renamed PlayerExtensions to Extensions
+* moved Extensions.GetPlayer(string/int) to Player.GetPlayer();
+```
 
 ## v.1.3-Beta
 ```
