@@ -1,7 +1,11 @@
 ## Latest
+
+## v.1.4-Beta
 ```
 + Player.Drop()
 + Player.UnitName
++ Player.GetAllPlayers(this Team[] teams)
++ Player.GetAllPlayers(this RoleType[] roles)
 + static class Decontamination
 + Decontamination.Controller
 + Decontamination.IsDecontaminationDisabled
@@ -47,6 +51,7 @@
 * Synapse.Plugin/Translation => Synapse.Api.Plugin.Plugin/Translation
 * renamed PlayerExtensions to Extensions
 * moved Extensions.GetPlayer(string/int) to Player.GetPlayer();
+* load informations about dependencies a little changed
 
 - Plugin.GetName
 ```
