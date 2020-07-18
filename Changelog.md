@@ -37,6 +37,7 @@
 + Server.BanPlayer
 + Server.Console
 + Server.GetMethodHash()
++ Player.UnitName
 
 * renamed PlayerExtensions to Extensions
 * moved Extensions.GetPlayer(string/int) to Player.GetPlayer();
