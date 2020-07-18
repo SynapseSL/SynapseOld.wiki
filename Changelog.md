@@ -1,6 +1,7 @@
 ## Latest
 ```
 + Player.Drop()
++ Player.UnitName
 + static class Decontamination
 + Decontamination.Controller
 + Decontamination.IsDecontaminationDisabled
@@ -17,6 +18,7 @@
 + Round.IsLobbyLocked
 + Round.Restart()
 + Round.Start()
++ Round.MTFRespawn()
 + static class Warhead
 + Warhead.Controller
 + Warhead.NukesitePanel
@@ -37,7 +39,6 @@
 + Server.BanPlayer
 + Server.Console
 + Server.GetMethodHash()
-+ Player.UnitName
 
 * renamed PlayerExtensions to Extensions
 * moved Extensions.GetPlayer(string/int) to Player.GetPlayer();
