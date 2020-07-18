@@ -39,9 +39,16 @@
 + Server.BanPlayer
 + Server.Console
 + Server.GetMethodHash()
++ PluginDetails (Attribute)
++ Plugin.Details
 
+* namespace Synapse.Permission renamed to Synapse.Configs
+* Configs renamed to SynapseConfigs and moved to Synapse.Configs
+* Synapse.Plugin/Translation => Synapse.Api.Plugin.Plugin/Translation
 * renamed PlayerExtensions to Extensions
 * moved Extensions.GetPlayer(string/int) to Player.GetPlayer();
+
+- Plugin.GetName
 ```
 
 ## v.1.3-Beta
