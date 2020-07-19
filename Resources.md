@@ -6,24 +6,24 @@
 # Roles
 | RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
 | :-: | :------------------------: | :--: | :-: |
-| 0   | Scp-173                    | 3200 | SCP |
-| 1   | Class-D Personnel          | 100  | CDP |
+| 0   | Scp173                     | 3200 | SCP |
+| 1   | ClassD                     | 100  | CDP |
 | 2   | Spectator                  | 100  | RIP |
-| 3   | Scp-106                    | 650  | SCP |
-| 4   | Nine-Tailed Fox Scientist  | 120  | MTF |
-| 5   | SCP-049                    | 1300 | SCP |
+| 3   | Scp106                     | 650  | SCP |
+| 4   | NtfScientist               | 120  | MTF |
+| 5   | SCP049                     | 1300 | SCP |
 | 6   | Scientist                  | 100  | RSC |
-| 7   | SCP-079                    | 100  | SCP |
-| 8   | Chaos Insurgency           | 120  | CHI |
-| 9   | SCP-096                    | 2000 | SCP |
-| 10  | SCP-049-2                  | 300  | SCP |
-| 11  | Nine-Tailed Fox Lieutenant | 120  | MTF |
-| 12  | Nine-Tailed Fox Commander  | 150  | MTF |
-| 13  | Nine-Tailed Fox Cadet      | 100  | MTF |
-| 14  | TUTORIAL                   | 100  | TUT |
-| 15  | Facility Guard             | 100  | MTF |
-| 16  | SCP-939-53                 | 2200 | SCP |
-| 17  | SCP-939-89                 | 2200 | SCP |
+| 7   | SCP079                     | 100  | SCP |
+| 8   | ChaosInsurgency            | 120  | CHI |
+| 9   | SCP096                     | 2000 | SCP |
+| 10  | SCP0492                    | 300  | SCP |
+| 11  | NtfLieutenant              | 120  | MTF |
+| 12  | NtfCommander               | 150  | MTF |
+| 13  | NtfCadet                   | 100  | MTF |
+| 14  | Tutorial                   | 100  | TUT |
+| 15  | FacilityGuard              | 100  | MTF |
+| 16  | SCP93953                   | 2200 | SCP |
+| 17  | SCP93989                   | 2200 | SCP |
 
 # Teams
 | TeamID | TeamName |
