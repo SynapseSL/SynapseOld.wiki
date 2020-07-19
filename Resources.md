@@ -11,19 +11,19 @@
 | 2   | Spectator                  | 100  | RIP |
 | 3   | Scp106                     | 650  | SCP |
 | 4   | NtfScientist               | 120  | MTF |
-| 5   | SCP049                     | 1300 | SCP |
+| 5   | Scp049                     | 1300 | SCP |
 | 6   | Scientist                  | 100  | RSC |
-| 7   | SCP079                     | 100  | SCP |
+| 7   | Scp079                     | 100  | SCP |
 | 8   | ChaosInsurgency            | 120  | CHI |
-| 9   | SCP096                     | 2000 | SCP |
-| 10  | SCP0492                    | 300  | SCP |
+| 9   | Scp096                     | 2000 | SCP |
+| 10  | Scp0492                    | 300  | SCP |
 | 11  | NtfLieutenant              | 120  | MTF |
 | 12  | NtfCommander               | 150  | MTF |
 | 13  | NtfCadet                   | 100  | MTF |
 | 14  | Tutorial                   | 100  | TUT |
 | 15  | FacilityGuard              | 100  | MTF |
-| 16  | SCP93953                   | 2200 | SCP |
-| 17  | SCP93989                   | 2200 | SCP |
+| 16  | Scp93953                   | 2200 | SCP |
+| 17  | Scp93989                   | 2200 | SCP |
 
 # Teams
 | TeamID | TeamName |
