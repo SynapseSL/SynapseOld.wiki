@@ -1,6 +1,6 @@
 ## Latest
 
-## v.1.4-Beta
+## v0.4.0-Beta
 ```
 + Player.Drop()
 + Player.UnitName
@@ -56,7 +56,7 @@
 - Plugin.GetName
 ```
 
-## v.1.3-Beta
+## v.0.3.0-Beta
 ```
 + Player.SendToServer(ushort port)
 + PlayerExtensions.GetAllPlayers(this Team team)
@@ -70,7 +70,7 @@
 - NullException in Player.Rank
 ```
 
-## v.1.2-Beta
+## v.0.2.0-Beta
 ```
 + NameTracking Config
 + Startup config to allow changing the Synapse installation location
@@ -79,7 +79,7 @@
 * Removed all refs from all Events
 ```
 
-## v.1.1-Beta:
+## v.0.1.0-Beta:
 ```
 + Translation now Supports \n
 + Player.Hurt()
