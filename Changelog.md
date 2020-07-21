@@ -5,6 +5,8 @@
 
 * All Functions of MainLoader and SynaspeManager are moved to Synapse
 * Player.CurRoom are now Player.Room
+
+- bug that Map.Rooms doesnt contain the Surface as Room
 ```
 
 
