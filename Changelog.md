@@ -1,4 +1,12 @@
 ## Latest
+```
++ static class Synapse
++ Synapse.Version
+
+* All Functions of MainLoader and SynaspeManager are moved to Synapse
+* Player.CurRoom are now Player.Room
+```
+
 
 ## v0.4.0-Beta
 ```
