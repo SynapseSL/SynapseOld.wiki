@@ -42,3 +42,5 @@ namespace Example
     }
 }
 ```
+
+If you understand it and maybe already test some Events you now want to add Configs to your Plugins to do it visit the [Config Page]()
