@@ -2,7 +2,7 @@
 
 Component are a Unity Feature and is really useful.
 
-You need to use them add UnityEngine.CoreModule.dll to your project dependencies.(This file is in the same Directory than the assembly-CSharp.dll)
+if you dont use the Nuget package you need to use them add UnityEngine.CoreModule.dll to your project dependencies.(This file is in the same Directory than the assembly-CSharp.dll)
 
 Components are a Part of a gameobject and any class can be added as component to a existing gameobject like the Player.
 
