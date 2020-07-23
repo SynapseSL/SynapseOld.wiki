@@ -1,7 +1,7 @@
 # MEC
 MEC is a really helpfully tool for developing because its allow you easily to do delays without Thread.Sleep() which pause the entire Server(dont use it)
 
-In order to use it you must add UnityEngine.CoreModule.dll and Assembly-CSharp-firstpass.dll to your project dependencies,which you can find both in your server files inside the same directory than the Assembly-CSharp.dll and add `using MEC` to your references.
+If you dont use the Nuget you must add UnityEngine.CoreModule.dll and Assembly-CSharp-firstpass.dll to your project dependencies,which you can find both in your server files inside the same directory than the Assembly-CSharp.dll and add `using MEC` to your references.
 
 ## Timing.CallDelayed(float,Action);
 A Method which do an Action delayed.
