@@ -9,22 +9,11 @@
 ***
 
 # Map
-
-**`WarheadController`** : Gives you the WarheadController.
-
-**`RoundLock`** : Activates/Deactivates the RoundLock (if the Round can end)
-
-**`LobbyLock`** : Activates/Deactivates the LobbyLock (if the Lobby can continue counting down)
-
 **`FriendlyFire`** : Activates/Deactivates the FriendlyFire on the server
 
 **`Lifts`** : Gives you a list of all lifts
 
 **`Rooms`** : Gives you a list of all [rooms](https://github.com/moelrobi/Synapse/wiki/Synapse-API#room)
-
-**`IsNukeDetonated`** : Is the nuke detonated?
-
-**`IsNukeInProgress`** : Is the nuke in progress?
 
 **`ActivatedGenerators`** : How many generators are activated?
 
@@ -36,17 +25,9 @@
 
 **`GetRandomSpawnPoint(RoleType roleType)`** : Gives you a random spawnpoint of the Role
 
-**`SpawnItem(ItemType itemType, float durability, Vector3 position, Quaternion rotation = default, int sight = 0, int barrel = 0, int other = 0))`** : Spawns a Item on the Map
-
 **`CassieMessage(string msg, bool makeHold, bool makeNoise)`** : Sends a Cassie Message
 
-**`StartDecontamination()`** : Starts the Decontamination
-
-**`StartNuke()`** : Starts the nuke
-
-**`StopNuke()`** : Stops the nuke
-
-**`DetonateNuke()`** : Detonates the nuke
+**`SpawnItem(ItemType itemType, float durability, Vector3 position, Quaternion rotation = default, int sight = 0, int barrel = 0, int other = 0))`** : Spawns a Item on the Map
 
 **`IsGroupAllowed(String groupname, String permission)`** : Has the group the permission?
 
@@ -56,13 +37,88 @@
 
 **`TurnOffAllLights(int duration, bool onlyHeavy = false)`** : Deactivates the lights
 
-# PlayerExtensions.
+***
 
-**`RaMessage(CommandSender sender, string message, bool success = true, RaCategory type = RaCategory.None)`** : Gives a player a message in the RemoteAdmin
+# Decontamination
 
-**`GetAllPlayers()`** : Gives all players on the server (or all players with the role)
+**`Controller`** : Gives you the Decontamination Controller
 
-**`GetPlayer()`** : Gives you the player object
+**`IsDecontaminationDisabled`** : Is the Decontamination Countdown disabled?
+
+**`IsDecontaminationInProgress`** : Is the Decontamination in Progress?
+
+**`StartDecontamination()`** : Starts the Decontamination
+
+***
+
+# Round
+
+**`RoundLenght`** : The time since the Round started
+
+**`StartedTime`** : The time the Round started
+
+**`IsStarted`** : Is the Round started?
+
+**`IsLocked`** : Get/Sets if the Round is locked
+
+**`IsLobbyLocked`** : Get/Sets if the Lobby is locked
+
+**`Escaped_Ds`** : The Amount of escaped ClassD`s
+
+**`Escaped_Scientists`** : The Amount of escaped Scientists
+
+**`Kills_by_Scps`** : The Amount of kills by Scps
+
+**`Changed_into_Zombies`** : The Amount of persons changed into Zombies
+
+**`Restart()`** : Restarts the Round
+
+**`Start()`** : Starts the Round
+
+**`MTFRespawn(bool IsCI)`** : Spawns Mtf/Chaos
+
+***
+
+# Server
+**`Host`** : Gives you the Player object of the Server
+
+**`Name`** : Get/Sets the ServerName
+
+**`Port`** : Get/Sets the Port of the Server
+
+**`SendSpawnMessage`** : SpawnMessage MethodInfo
+
+**`Broadcast`** : The Broadcast object of the Server
+
+**`BanPlayer`** : The BanPlayer object of the Server
+
+**`Console`** : Gives you the ServerConsole
+
+**`GetMethodHash`** : Gives you the MethodHash
+
+***
+
+# Warhead
+
+**`Controller`** : Gives you the Decontamination Controller
+
+**`NukesitePanel`** : Gives you the NukesiktePanel
+
+**`DetonationTimer`** : The Time to Detonation
+
+**`IsNukeDetonated`** : Is the Nuke Detonated?
+
+**`IsNukeInProgress`** : Is the Nuke in Progress?
+
+**`StartNuke()`** : Starts the Nuke
+
+**`StopNuke()`** : Stops the Nuke
+
+**`DetonateNuke()`** Detonates the Nuke
+
+**`Shake()`** : Shakes the Screen for all player like when the Nuke explodes
+
+***
 
 # Jail
 An object which contains Information about the Jail State of a Player
@@ -144,7 +200,7 @@ It contains almost every component from `ReferenceHub`.
 
 **`Side`** : The "Side" the player is on (ClassDs are on TeamChaos, Scientists are on Team MTF)
 
-**`CurRoom`** : The Room where the player currently is
+**`Room`** : The Room where the player currently is
 
 **`Connection`** : The NetworkConnection of the player (often used by vanilla methods)
 
@@ -160,13 +216,13 @@ It contains almost every component from `ReferenceHub`.
 
 **`Rank`** : The UserGroup the player is in
 
-**`Permission`** : The Permission of the User
-
 **`GroupName`** : The name of the group the user has
 
 **`RankColor`** : The color of the rank (**Note:** This will not change the permissions)
 
 **`RankName`** : The name which is shown (**Note:** This will not change the permissions)
+
+**`Permission`** : The Permission of the User
 
 **`IsMuted`** : Is the player muted
 
@@ -185,6 +241,8 @@ It contains almost every component from `ReferenceHub`.
 **`IsDead`** : Is the player dead
 
 **`Jail`** : The [Jail object](https://github.com/moelrobi/Synapse/wiki/Synapse-API#jail) of the Player
+
+**`UnitName`** : Gets/Sets the UnitName of the Player
 
 **`Kick(string message)`** : Kicks the player
 
@@ -211,6 +269,8 @@ It contains almost every component from `ReferenceHub`.
 **`HideTag()`** : Hides for normal player the RankName the player has
 
 **`GiveItem(ItemType itemType, float duration = float.NegativeInfinity, int sight = 0, int barrel = 0, int other = 0)`** : Gives the player a item
+
+**`DropItem(Inventory.SyncItemInfo item)`** : Drops a Item from the PlayerInventory
 
 **`ClearInventory()`** : Clears the players Inventory
 
