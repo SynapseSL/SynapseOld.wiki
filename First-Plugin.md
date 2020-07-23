@@ -1,27 +1,36 @@
-# First Steps
+# Installing Synapse in your project
+To Start with Synapse they are 2 Ways:
 
-Install an [SCP:SL Dedicated Server](https://steamdb.info/app/996560/) with Synapse so you can test your plugins and have all required files.
+The first recommended option is to use the SynapseSL Nuget packet. To install it (in Visual Studio) click Project -> Manage NuGet Packages -> Browse -> type in search SynapseSL -> install. Now you are finished and can use Synapse in your project.
 
-Follow the guide in the wiki [how to create the required Assemblies](https://github.com/moelrobi/Synapse/wiki/Synapse-ModLoader-Patcher) or just [download](https://github.com/moelrobi/Synapse/releases/download/v.1.0-beta/SynapseModLoader.zip) the already publicised Assemblie
+The Second way of installing Synapse is to install a scp:sl server and download the Synapse.zip and SynapseModLoader.zip and search for all dependencies you need yourself but its much more complicated so do not do it if you have the option to install the NuGet package! 
 
-Add the `Synapse.dll` to your project. (Please note that it is recomended to include the `Assembly-CSharp-Synapse-publicized.dll` for most Applications and allow unsafe code in your project.)
+# The First Line of Code
+Now that Synapse is installed in your project we can start with developing a Plugin!
 
-Create a Class which inherit from Synapse.Plugin and override `void OnEnable()` and `string GetName` to the Class.
+In order to to this you must add `using Synapse.Api.Plugin` at the top and create a Class which inherit from Synapse.Api.Plugin.Plugin and contains the override `void OnEnable()`. Now we are finished already with a Synapse Plugin which do nothing but works! But Synapse doesn`t know anything about the Plugin now because of which we have to add the Attribute Synapse.Api.Plugin.PluginDetails.
 
 Doing that should resolve in a Plugin that is looking like this:
 ```csharp
-using Synapse;
+using Synapse.Api.Plugin;
 
 namespace Example
 {
+    [PluginDetails(
+        Author = "Dimenzio",
+        Description = "My Awesome First Plugin!",
+        Name = "First-Plugin",
+        SynapseMajor = 1,
+        SynapseMinor = 0,
+        SynapsePatch = 0,
+        Version = "1.0.0"
+        )]
     public class Example : Plugin
     {
         public override void OnEnable()
         {
             
         }
-
-        public override string GetName => "YourPluginName";
     }
 }
 ```
