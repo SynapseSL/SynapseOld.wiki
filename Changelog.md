@@ -1,4 +1,4 @@
-## Latest
+## v0.5.0-Beta
 ```
 + static class Synapse
 + Synapse.Version
