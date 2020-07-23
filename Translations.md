@@ -37,3 +37,5 @@ namespace Example
     }
 }
 ```
+
+If you understand even the Translation System you know all the Features of Synapse! Now the last thing to do is do look at the [ApiList](https://github.com/moelrobi/Synapse/wiki/Synapse-API) to find useful Methods you can use in your Plugin, learn from the [Example Plugin](https://github.com/GrafDimenzio/Example-Plugin/tree/master/Example%20Plugin) to learn how to write an entire Plugin, try to learn to work with: [Mec](https://github.com/moelrobi/Synapse/wiki/MEC) a useful Tool for delays, [Components](https://github.com/moelrobi/Synapse/wiki/Components) to easily store informations for each Player or other gameobjects or you can learn to do a [Harmony](https://github.com/moelrobi/Synapse/wiki/Harmony) Patch!
