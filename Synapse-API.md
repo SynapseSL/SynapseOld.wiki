@@ -1,3 +1,11 @@
+# Synapse
+
+**`Version`** : Gives you the Current Version of Synapse as a string
+
+**`VersionNumber`** : Gives you the Current Version of Synapse as a number
+
+***
+
 # Log
 
 **`Info(String message)`** : Send an info message in the ServerConsole
@@ -153,8 +161,19 @@ An object which represents a room on the map
 **`Zone`** : The [ZoneType](https://github.com/moelrobi/Synapse/wiki/Synapse-API#enums) in which the room is
 
 # Player
-
 A object which represents a player.
+
+***StaticMethods*** and variables(you can alway access them with Player.Method())
+
+**`Host`** : Gives you the Server as PlayerObject
+
+**`GetAllPlayers()`** : Gives you all Players on the Server
+
+**`GetPlayer(int id)`** : Gives you the Player with that PlayerID
+
+**`GetPlayer(string arg)`** : Gives you the Player with that PlayerID,UserID or nickname
+
+***ObjectMethods*** and variables(you need to access them a object)
 
 It contains almost every component from `ReferenceHub`.
 
