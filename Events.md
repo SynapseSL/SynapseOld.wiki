@@ -10,22 +10,28 @@ We have 4 types of events
 In order to use them add a Refrence `using Synapse.Events` at the top and hook the Events from the Events class that you need.
 
 Basic Example:
-
 ```csharp
-using Synapse;
-using Synapse.Events
+using Synapse.Api.Plugin;
+using Synapse.Events;
 
 namespace Example
 {
+    [PluginDetails(
+        Author = "Dimenzio",
+        Description = "My Awesome First Plugin!",
+        Name = "First-Plugin",
+        SynapseMajor = 1,
+        SynapseMinor = 0,
+        SynapsePatch = 0,
+        Version = "1.0.0"
+        )]
     public class Example : Plugin
     {
         public override void OnEnable()
         {
-            Log.Info("Hello")
+            Log.Info("Hello");
             Events.PlayerJoinEvent += this.OnJoin;
         }
-
-        public override string GetName => "YourPluginName";
 
         private void OnJoin(ref PlayerJoinEvent ev)
         {
