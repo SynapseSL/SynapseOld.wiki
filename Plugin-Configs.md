@@ -66,3 +66,5 @@ namespace Example
     }
 }
 ```
+
+Have you understand everything? The next step would be to learn how the the [Translation System](https://github.com/moelrobi/Synapse/wiki/Translations) of Synapse works!
