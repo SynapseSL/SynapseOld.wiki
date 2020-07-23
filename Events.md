@@ -33,7 +33,7 @@ namespace Example
             Events.PlayerJoinEvent += this.OnJoin;
         }
 
-        private void OnJoin(ref PlayerJoinEvent ev)
+        private void OnJoin(PlayerJoinEvent ev)
         {
             //Here can you Execute code that will be activated when a Player join. In ev are all informations about the Event like The Player that joins = ev.Player
 
