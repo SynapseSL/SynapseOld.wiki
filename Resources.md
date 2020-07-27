@@ -75,3 +75,39 @@
 | 33  | Adrenaline                 | Medical    | 2   |
 | 34  | Painkillers                | Medical    | 2   |
 | 35  | Coin                       | NoCategory | 0   |
+
+# Vanilla Commands
+Here all Vanilla RemoteAdmin Commands which are not implemented in the graphical RemoteAdmin
+| Command | Aliases | Description |
+| :-: | :-----: | :-: |
+| @{message} | /// | Send the Message to all Admins on the Server |
+| ping | /// | Gives you your ping to the Server |
+| ffd | tk,tdk | Command to manage the Firendly Fire Detector in game |
+| Config | /// | Config Command |
+| SLML_STYLE | /// | I dont fucking know |
+| Clear {playerid} | Strip | Clears the Inventory of the player |
+| Doorlist | dl | Gives you a list of all doors |
+| TIMEDEFFECT {player} {effectname}={duration} | TPFX,TEFFECT | Gives the Player the effect and remove it after the duration |
+| bc {duration} {message} | ALERTMONO,Alert,BROADCASTMONO,cl | send a broadcast to all players |
+| CLEARBC | CLEARALERT,BCCLEAR,ALERTCLEAR,BCMONO,BROADCAST | Clears all Broadcasts |
+| pm | /// | Permission Manager command |
+| Offlinaban {userid} {duration} {reason} | oban | banns a player even if he is offline |
+| hello | /// | Hello World Command |
+| intercomtext {message}| icomtxt | sets the intercom message |
+| name {playerid} {newname} | nickname,displayname,nick | sets the displayed name of the user |
+| Roundtime | RTIME,rt | Gives you the RoundTime |
+| SETHP {player} {health} | /// | Sets the health of the Player |
+| speak | /// | You speak in the intercom |
+| Setgroup {playerid} {group} | /// | sets the player in a group |
+| Cassie {message} | Cassie_sl | The message will be announced like the mtfs |
+| Cassie_Silent {message} | CASSIE_SN,CASSIE_SILENTNOISE | Cassie Message without the start sound |
+| unban | /// | unbans a player |
+| kill {playerid} | /// | kills a player |
+| Enrage | /// | Enrages you as ShyGuy |
+| RELOADCONFIG | /// | reloads the configs |
+| perm | /// | Gives you your Permission Levels |
+| groups | /// | Gives you a List of all ServerGroups on this Server |
+| STOPNEXTROUND | SNR | Stops the Server in the next round |
+| Sudo {command} | Rcon | Sends a command as ServerConsole |
+| Contact | /// | Gives you the Contact Emial |
+| Version | /// | Gives you the Server Version |
