@@ -109,5 +109,5 @@ Here are all Vanilla RemoteAdmin Commands which are not implemented in the graph
 | groups | /// | Gives you a List of all ServerGroups on this Server |
 | STOPNEXTROUND | SNR | Stops the Server in the next round |
 | Sudo {command} | Rcon | Sends a command as ServerConsole |
-| Contact | /// | Gives you the Contact Emial |
+| Contact | /// | Gives you the Contact Email |
 | Version | /// | Gives you the Server Version |
