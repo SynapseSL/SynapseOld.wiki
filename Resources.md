@@ -77,7 +77,7 @@
 | 35  | Coin                       | NoCategory | 0   |
 
 # Vanilla Commands
-Here all Vanilla RemoteAdmin Commands which are not implemented in the graphical RemoteAdmin
+Here are all Vanilla RemoteAdmin Commands which are not implemented in the graphical RemoteAdmin
 | Command | Aliases | Description |
 | :-: | :-----: | :-: |
 | @{message} | /// | Send the Message to all Admins on the Server |
