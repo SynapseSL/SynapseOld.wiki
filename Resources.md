@@ -89,8 +89,8 @@ Here are all Vanilla RemoteAdmin Commands which are not implemented in the graph
 | Clear {playerid} | Strip | Clears the Inventory of the player |
 | Doorlist | dl | Gives you a list of all doors |
 | TIMEDEFFECT {player} {effectname}={duration} | TPFX,TEFFECT | Gives the Player the effect and remove it after the duration |
-| bc {duration} {message} | ALERTMONO,Alert,BROADCASTMONO,cl | send a broadcast to all players |
-| CLEARBC | CLEARALERT,BCCLEAR,ALERTCLEAR,BCMONO,BROADCAST | Clears all Broadcasts |
+| bc {duration} {message} | ALERTMONO,Alert,BROADCASTMONO,BCMONO,BROADCAST | send a broadcast to all players |
+| CLEARBC | CLEARALERT,BCCLEAR,ALERTCLEAR,cl | Clears all Broadcasts |
 | pm | /// | Permission Manager command |
 | Offlinaban {userid} {duration} {reason} | oban | banns a player even if he is offline |
 | hello | /// | Hello World Command |
