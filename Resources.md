@@ -100,8 +100,8 @@ Here are all Vanilla RemoteAdmin Commands which are not implemented in the graph
 | SETHP {player} {health} | /// | Sets the health of the Player |
 | speak | /// | You speak in the intercom |
 | Setgroup {playerid} {group} | /// | sets the player in a group |
-| Cassie {message} | Cassie_sl | The message will be announced like the mtfs |
-| Cassie_Silent {message} | CASSIE_SN,CASSIE_SILENTNOISE | Cassie Message without the start sound |
+| Cassie {message} | /// | The message will be announced like the mtfs |
+| Cassie_Silent {message} | CASSIE_SN,CASSIE_SILENTNOISE,Cassie_sl | Cassie Message without the start sound |
 | unban | /// | unbans a player |
 | kill {playerid} | /// | kills a player |
 | Enrage | /// | Enrages you as ShyGuy |
