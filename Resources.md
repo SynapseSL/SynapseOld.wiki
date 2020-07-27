@@ -2,6 +2,7 @@
 * [Roles](https://github.com/moelrobi/Synapse/wiki/Resources#roles)
 * [Teams](https://github.com/moelrobi/Synapse/wiki/Resources#teams)
 * [Items](https://github.com/moelrobi/Synapse/wiki/Resources#items)
+* [Vanilla Commands](https://github.com/SynapseSL/Synapse/wiki/Resources#vanilla-commands)
 
 # Roles
 | RoleID | Role Name | Health | [Team](https://github.com/moelrobi/Synapse/wiki/Resources#teams) |
