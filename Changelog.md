@@ -1,3 +1,35 @@
+## v1.1.2
+```
+* fix speaking Event
+* fix Generator Event
+* fix Synapse Patcher that he now also Patch the Modloader in the publiced assembly
+```
+
+## v1.1.1
+```
+* Fix bug that commandsender.GetPlayer() had Issues to get the Server
+* Update to game version 10.0.1
+* Fix the patcher to now properly publiczing everything
+```
+
+
+## v1.1.0
+```
++ Map.IntercomText
++ Player.DisplayName
++ Player.Ping
++ Added Support for Base Game Modular Command System (Wiki entry will follow soon!)
+
+* Categorized all Harmony Patches
+* Removed SM from ServerName Tracking
+* Remote KeyCard should work now properly
+```
+
+## v1.0.1
+```
+* bug fixed that you have to use reloadconfigs twice
+```
+
 ## v0.5.0-Beta
 ```
 + static class Synapse
