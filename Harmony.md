@@ -1,8 +1,8 @@
 # Harmony
-Harmony is a powerful Runtime .NET Patcher.
+Harmony is a powerful runtime .NET Patcher.
 
 It is used to create all Events and with it you can create your own Events.
 
-For a Tutorial read the [Harmony Wiki](https://github.com/pardeike/Harmony/wiki/Patching)
+For a Tutorial, please read the [Harmony Wiki](https://github.com/pardeike/Harmony/wiki/Patching)
 
-**Note: In Order to work with Harmony you must add 0Harmony.dll from `%appdata%\Synapse\dependencies` Windows or `.config\Synapse\dependencies` Linux to your project dependencies or install the Harmony NuGet Package**
+**Note: In Order to work with Harmony you must add `0Harmony.dll` from `%appdata%\Synapse\dependencies` on Windows or `.config\Synapse\dependencies` on Linux to your project dependencies or install the Harmony NuGet Package**
