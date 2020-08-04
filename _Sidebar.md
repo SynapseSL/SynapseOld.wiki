@@ -20,6 +20,7 @@
 
 * **[First Plugin](https://github.com/moelrobi/Synapse/wiki/First-Plugin)**
 * **[Events](https://github.com/moelrobi/Synapse/wiki/Events)**
+* **[Commands](https://github.com/SynapseSL/Synapse/wiki/Modular-Commands)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Plugin-Configs)**
 * **[Translations](https://github.com/moelrobi/Synapse/wiki/Translations)**
 * **[EventList](https://github.com/moelrobi/Synapse/wiki/EventList)**
