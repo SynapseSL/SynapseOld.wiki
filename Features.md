@@ -10,4 +10,5 @@ All Features of Synapse:
 * A Config for the Femur breaker how many persons are required
 * A Config for Join Messages
 * Many Events
+* Modular Command-System
 * An easy to understand and good documented API
