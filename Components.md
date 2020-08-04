@@ -1,16 +1,15 @@
 # Components
+Component is a Unity Feature and it's really useful.
 
-Component are a Unity Feature and is really useful.
+**If you dont use the NuGet package:** You will need if you want to use them, add `UnityEngine.CoreModule.dll` to your project dependencies. You can find this file in your Server Directory.
 
-**If you dont use the Nuget package** you need to use them add UnityEngine.CoreModule.dll to your project dependencies.(This file is in the same Directory than the assembly-CSharp.dll)
+Components are a part of an GameObject and any class can be added as an Component to an existing GameObject like f.e. the Player.
 
-Components are a Part of a gameobject and any class can be added as component to a existing gameobject like the Player.
+To add a Component to a GameObject you may use the method `GameObject.AddComponent<Class>();`. To get a Component from an GameObject, you may use `GameObject.GetComponent<Class>()`.
 
-To add a component to a Gameobject you can use the method `gameobject.AddComponent<Class>();` to get a Component from a gameobject you can use `gameobject.GetComponent<Class>()`.
+**Note: The Class must inherit from MonoBehavoir**
 
-**Note: The Class must inheritance from MonoBehavoir**
-
-In this Components can you Store Variables for each Player or execute methods.
+In these Components you can store variables foreach Player or execute methods.
 
 **Extra: We have the Event `LoadComponentsEvent` which activates when all the other Components of a Player gets added**
 
