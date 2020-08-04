@@ -1,4 +1,4 @@
-## v1.1.2
+## v1.1.2 - Latest
 ```
 * fix speaking Event
 * fix Generator Event
