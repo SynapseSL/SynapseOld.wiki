@@ -1,10 +1,10 @@
 # MEC
-MEC is a really helpfully tool for developing because its allow you easily to do delays without Thread.Sleep() which pause the entire Server(dont use it)
+MEC is the threading system used in SP:SL. It's commonly used to create delays in code execution to for example wait 2 - 3 seconds.
 
-If you dont use the Nuget you must add UnityEngine.CoreModule.dll and Assembly-CSharp-firstpass.dll to your project dependencies,which you can find both in your server files inside the same directory than the Assembly-CSharp.dll and add `using MEC` to your references.
+If you dont use the NuGet package, you will need to add the refrence `UnityEngine.CoreModule.dll` and `Assembly-CSharp-firstpass.dll` to your project dependencies. Both of these can be found in the main Server Directory
 
-## Timing.CallDelayed(float,Action);
-A Method which do an Action delayed.
+## Timing.CallDelayed(float duration,Action action);
+A method which does an action delayed.
 
 Example:
 ```csharp
@@ -20,9 +20,9 @@ Timing.CallDelayed(5f, () =>
 ```
 
 # Coroutines
-They are really useful to do loops which should loop every x seconds or just do many actions in specified order with a delay between them.
+Coroutines are a very useful tool if you need to repeat code. You can execute code every x seconds, with timed delays.
 
-To create a Method which can be a Coroutine it must return `IEnumerator<float>`.To start a Coroutine you can use `Timing.RunCoroutine(Coroutine methode)` `Note this Method will start the method and also give you the object CoroutineHandle` and to do a delay you must use `yield return Timing.WaitForSeconds(float);`
+To create a a Coroutine create a method that returns an `IEnumerator<float>`. To start a Coroutine you can use the method: `Timing.RunCoroutine(Coroutine method)` **Note: This Method will start the Coroutine and also give you an object `CoroutineHandle`** For a delay inside the Code, you need to use `yield return Timing.WaitForSeconds(float duration);`
 
 ### Example to Start a Coroutine:
 ```csharp
@@ -59,7 +59,7 @@ namespace Example
 }
 ```
 
-As you see this `Log.Info("Hello");` will now be called each 5 seconds.If we want to stop that we can use `yield break;` or store the Coroutine in `List<CoroutineHandle>` when we start it and Kill it later with `Timing.KillCoroutines(List<CoroutineHandle>);`
+As you see this `Log.Info("Hello");` will now be called every 5 seconds. If you want to stop the Coroutine, you can use `yield break;` or store the Coroutine as `List<CoroutineHandle>`. Then you can kill the Coroutine with this call: `Timing.KillCoroutines(List<CoroutineHandle>);`
 
 ### Example for `yield break;`:
 ```csharp
@@ -117,7 +117,7 @@ namespace Example
         {
             CoroutineHandles.Add(Timing.RunCoroutine(ExampleCoroutine()));
 
-            //kills the Coroutine(just a basic Example you can connect this to an Event like Roundrestart)
+            //Kills the Coroutine (Just a basic example you may need to connect this to an event like RoundRestart)
             Timing.CallDelayed(30f,() => Timing.KillCoroutines(CoroutineHandles));
         }
 
