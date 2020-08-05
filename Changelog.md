@@ -1,3 +1,13 @@
+## UpComing Release
+```
++ Map.SpawnWorkStation
++ Map.SpawnRagdoll
+
+* ReloadCommand and ReloadPermissions are now modular
+
+- removed bug which prevents ClientCommands to function
+```
+
 ## v1.1.2 - Latest
 ```
 * fix speaking Event
