@@ -33,7 +33,7 @@ using System;
 namespace Synapse.Commands
 {
     [CommandHandler(typeof(RemoteAdminCommandHandler))]
-    public class PluginsCommand : ICommand
+    public class MyCommand : ICommand
     {
         public string Command { get; } = "mycommand";
 
