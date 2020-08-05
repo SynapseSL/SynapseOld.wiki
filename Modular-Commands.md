@@ -25,3 +25,31 @@ The sender is the person which sends the command. You can use `sender.GetPlayer(
 
 You have to define the string respone before returning true or false and it is the Message the player will get.
 
+Example:
+```csharp
+using CommandSystem;
+using System;
+
+namespace Synapse.Commands
+{
+    [CommandHandler(typeof(RemoteAdminCommandHandler))]
+    public class PluginsCommand : ICommand
+    {
+        public string Command { get; } = "mycommand";
+
+        public string[] Aliases { get; } = new string[]
+        {
+            "mc",
+        };
+
+        public string Description { get; } = "My First Command";
+
+        public bool Execute(ArraySegment<string> arguments, ICommandSender sender, out string respone)
+        {
+            //Here you can do all the stuff which should happen when someone use the Command
+            resopne = $"Your Name is {sender.GetPlayer().NickName}";
+            return true;
+        }
+    }
+}
+```
