@@ -23,7 +23,7 @@ The Execute method gives you a Array of arguments so as example if someone use t
 
 The sender is the person which sends the command. You can use `sender.GetPlayer()` to get the Player object of the person.
 
-You have to define the string respone before returning true or false and it is the Message the player will get.
+You have to define the string `respone` before returning true or false and it is the Message the player will get.
 
 Example:
 ```csharp
@@ -53,3 +53,5 @@ namespace Synapse.Commands
     }
 }
 ```
+
+You dont have todo anymore! if this class is in your Plugin Synapse will find it and activate it for you!
