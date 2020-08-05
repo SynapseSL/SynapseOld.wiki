@@ -1,7 +1,7 @@
 ## UpComing Release
 ```
-+ Map.SpawnWorkStation
-+ Map.SpawnRagdoll
++ Map.SpawnWorkStation()
++ Map.SpawnRagdoll()
 
 * ReloadCommand and ReloadPermissions are now modular
 
