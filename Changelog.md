@@ -1,5 +1,7 @@
 ## UpComing Release
 ```
++ PluginInfo Command
++ Plugins Command
 + Map.SpawnWorkStation()
 + Map.SpawnRagdoll()
 
