@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ Server.GetObjectsOf<UnityObject>()
 + PluginInfo Command
 + Plugins Command
 + Map.SpawnWorkStation()
