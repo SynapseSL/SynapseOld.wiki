@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ KeyPressEvent (Activates when a Player press a Key and synced his binds)
 + Server.GetObjectsOf<UnityObject>()
 + PluginInfo Command
 + Plugins Command
