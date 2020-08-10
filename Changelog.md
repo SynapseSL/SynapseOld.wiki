@@ -1,5 +1,8 @@
 ## UpComing Release
 ```
++ Player.DimScreen()
++ Player.ShakeScreen()
++ override Reloadconfigs method in Plugin class
 + KeyPressEvent (Activates when a Player press a Key and synced his binds)
 + Server.GetObjectsOf<UnityObject>()
 + PluginInfo Command
