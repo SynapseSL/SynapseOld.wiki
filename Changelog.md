@@ -1,5 +1,7 @@
 ## UpComing Release
 ```
++ Scp106CreatePortalEvent
++ Player.DoNotTrack
 + Player.DimScreen()
 + Player.ShakeScreen()
 + override Reloadconfigs method in Plugin class
