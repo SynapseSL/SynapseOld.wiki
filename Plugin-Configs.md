@@ -1,6 +1,6 @@
 # Server Configs
 
-You can use the `Synapse.Plugin.Config` to get the configs that are in [server-configs.yml](https://github.com/moelrobi/Synapse/wiki/Configs#server-configyml)
+You can use the `Synapse.Api.Plugin.Plugin.Config` to get the configs that are in [server-configs.yml](https://github.com/moelrobi/Synapse/wiki/Configs#server-configyml)
 
 This is a YAML config so you can do for example: `Config.GetString("configname","default value");` or `Config.GetInt("configname",default value)` to get the values.
 
