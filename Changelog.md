@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ Player.DropAllItems()
 + Scp106CreatePortalEvent
 + Player.DoNotTrack
 + Player.DimScreen()
