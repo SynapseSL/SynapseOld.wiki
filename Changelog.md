@@ -1,4 +1,4 @@
-## UpComing Release
+## v1.2.0 - latest
 ```
 + PlayerHealEvent
 + Player.DropAllItems()
@@ -21,7 +21,7 @@
 - removed bugs with Generators
 ```
 
-## v1.1.2 - Latest
+## v1.1.2
 ```
 * fix speaking Event
 * fix Generator Event
