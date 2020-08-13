@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ PlayerHealEvent
 + Player.DropAllItems()
 + Scp106CreatePortalEvent
 + Player.DoNotTrack
