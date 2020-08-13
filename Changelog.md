@@ -17,6 +17,7 @@
 * ReloadCommand and ReloadPermissions are now modular
 
 - removed bug which prevents ClientCommands to function
+- removed bugs with Generators
 ```
 
 ## v1.1.2 - Latest
