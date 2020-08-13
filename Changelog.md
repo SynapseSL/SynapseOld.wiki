@@ -15,6 +15,7 @@
 + Map.SpawnRagdoll()
 
 * ReloadCommand and ReloadPermissions are now modular
+* Improved Modular Command System
 
 - removed bug which prevents ClientCommands to function
 - removed bugs with Generators
