@@ -23,6 +23,8 @@
 
 **`Rooms`** : Gives you a list of all [rooms](https://github.com/moelrobi/Synapse/wiki/Synapse-API#room)
 
+**`IntercomText`** : Get/Set the text displayed in the intercom
+
 **`ActivatedGenerators`** : How many generators are activated?
 
 **`GetDoorPos(String doorname)`** : Gives the position of the door with that name
@@ -36,6 +38,12 @@
 **`CassieMessage(string msg, bool makeHold, bool makeNoise)`** : Sends a Cassie Message
 
 **`SpawnItem(ItemType itemType, float durability, Vector3 position, Quaternion rotation = default, int sight = 0, int barrel = 0, int other = 0))`** : Spawns a Item on the Map
+
+**`SpawnItem(ItemType itemType, float durability, Vector3 position, Vector3 scale, Quaternion rotation = default, int sight = 0, int barrel = 0, int other = 0)`** : Spawns a Item on the Map with a specific scale
+
+**`SpawnWorkStation(Vector3 position,Vector3 rotation,Vector3 size)`** : Spawns a WorkStation on the Map
+
+**`SpawnRagdoll(Vector3 Position,RoleType role,string killer = "World")`** : Spawns a Ragdoll on the Map
 
 **`IsGroupAllowed(String groupname, String permission)`** : Has the group the permission?
 
@@ -102,7 +110,15 @@
 
 **`Console`** : Gives you the ServerConsole
 
-**`GetMethodHash`** : Gives you the MethodHash
+**`RaCommandHandler`** : The RemoteAdmin Command Handler
+
+**`GameCoreCommandHandler`** : The ServerConsole Command Handler
+
+**`ClientCommandHandler`** : The Client Command Handler of Scp:SL
+
+**`GetObjectsOf<UnityObject>()`** : Gives you a list of all objects with this Type
+
+**`GetMethodHash(Type invokeClass, string methodName)`** : Gives you the MethodHash
 
 ***
 
@@ -181,6 +197,8 @@ It contains almost every component from `ReferenceHub`.
 
 **`NickName`** : The name of the player
 
+**`DisplayName`** : Get / Set the Displayed Name of the User
+
 **`PlayerId`** : The PlayerId of the player (The Id you can see in RemoteAdmin)
 
 **`UserId`** : The UserId of the player (@steam, @discord, etc.)
@@ -249,6 +267,8 @@ It contains almost every component from `ReferenceHub`.
 
 **`Camera`** : The current camera the player uses (Scp079 only, if not null)
 
+**`Ping`** : Gives you the Ping of the Player to the Server
+
 **`RotationFloat`** : The rotation float of the player
 
 **`IsCuffed`** : Is the player cuffed?
@@ -262,6 +282,8 @@ It contains almost every component from `ReferenceHub`.
 **`Jail`** : The [Jail object](https://github.com/moelrobi/Synapse/wiki/Synapse-API#jail) of the Player
 
 **`UnitName`** : Gets/Sets the UnitName of the Player
+
+**`DoNotTrack`** : If the Client sends a DnT Signal, useful for storing data
 
 **`Kick(string message)`** : Kicks the player
 
@@ -289,6 +311,8 @@ It contains almost every component from `ReferenceHub`.
 
 **`GiveItem(ItemType itemType, float duration = float.NegativeInfinity, int sight = 0, int barrel = 0, int other = 0)`** : Gives the player a item
 
+**`DropAllItems()`** : Drops the Entire Inventory of the Player
+
 **`DropItem(Inventory.SyncItemInfo item)`** : Drops a Item from the PlayerInventory
 
 **`ClearInventory()`** : Clears the players Inventory
@@ -302,6 +326,10 @@ It contains almost every component from `ReferenceHub`.
 **`Hurt(int amount, DamageTypes.DamageType damagetype = default,Player attacker = null)`** : Hurts the Player
 
 **`SendToServer(ushort port)`** : Sends the Player to a server in the same Network with this port(if such a server not exist he will be disconnected)
+
+**`DimScreen()`** : Makes the Screen of the Player for the entire Round black
+
+**`ShakeScreen(bool achieve = false)`** : Shakes the Screen of the Player like when the Warhead explodes
 
 # Enums
 
