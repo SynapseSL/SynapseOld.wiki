@@ -130,6 +130,8 @@
 
 **`NukesitePanel`** : Gives you the NukesiktePanel
 
+**`LeverStatus`** : Get / Set the LeverStatus
+
 **`DetonationTimer`** : The Time to Detonation
 
 **`IsNukeDetonated`** : Is the Nuke Detonated?
