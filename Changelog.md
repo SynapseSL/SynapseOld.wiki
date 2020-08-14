@@ -1,3 +1,9 @@
+## v1.2.1
+```
++ PlayerThrowGrenadeEvent
+* update to Scp:SL v.10.0.2
+```
+
 ## v1.2.0 - latest
 ```
 + PlayerHealEvent
