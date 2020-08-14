@@ -234,21 +234,6 @@ ev.Role = The Role that the Player is getting assigend to.
 
 ***
 
-## PlayerSetGroupEvent
-Invoked when a Player gets a ServerGroup.
-
-Parameter: `(PlayerSetGroupEvent ev)`
-```
-ev.Player = The Player that is getting a Group
-ev.ByAdmin = Is The Role given by a Admin?
-ev.Group = The Group the Player will get
-ev.RaAcces = Gets the Player acces to the RemoteAdmin?
-ev.Showtag = After getting the Group should the Badge be shown?
-ev.Allow = Is the Player allow to get this Grou
-```
-
-***
-
 ## PlayerTagEvent
 Invoked when a player request to hide/show his tag/badge
 
@@ -257,6 +242,43 @@ Parameter: `(PlayerTagEvent ev)`
 ev.Player = The Player that request to show/hide his tag/badge
 ev.ShowTag = Is the Request to show his tag/badge
 ev.Allow = Is the Player allow to show/hide his tag/badge
+```
+
+***
+
+## KeyPressEvent
+Invoked when a player press a key (and synced his binds before)
+
+Parameter: `(KeyPressEvent ev)`
+```
+ev.Player = The Player which press the key
+ev.Key = The Key which is pressed
+```
+
+***
+
+## PlayerHealEvent 
+Invoked when a Player heals himself
+
+Parameter: `(PlayerHealEvent ev)`
+```
+ev.Player = The Player which heals himself
+ev.Amount = The Amount of hp the Player heals
+ev.Allow = Is the Player allowed to heal?
+```
+
+***
+
+## PlayerThrowGrenadeEvent
+Invoked when a Player throws a Grenade
+
+Parameter: `(PlayerThrowGrenadeEvent ev)`
+```
+ev.Player = The Player which throws the Grenade
+ev.Grenade = The Grenade type which are thrown
+ev.Slow = Is it a Grenade which is thrown short or far
+ev.FuseTime = The time until the Grenade will exploit
+ev.Allow = Is the Player Allowed to throw the Grenade
 ```
 
 ***
@@ -308,6 +330,17 @@ Parameter: `(Scp079GainLvlEvent ev)`
 ev.Allow = Can Scp079 level up?
 ev.NewLvl = The New Level of Scp079
 ev.Player = The Player that is Scp079
+```
+
+***
+
+##Scp106CreatePortalEvent
+Invoked when Scp106 creates a Portal
+
+Parameter: `(Scp106CreatePortalEvent ev)`
+```
+ev.Player = The Player which creates the Portal
+ev.Allow = Is the Player allowed to create the Portal
 ```
 
 ***
