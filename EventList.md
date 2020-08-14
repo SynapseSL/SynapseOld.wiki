@@ -334,7 +334,7 @@ ev.Player = The Player that is Scp079
 
 ***
 
-##Scp106CreatePortalEvent
+## Scp106CreatePortalEvent
 Invoked when Scp106 creates a Portal
 
 Parameter: `(Scp106CreatePortalEvent ev)`
