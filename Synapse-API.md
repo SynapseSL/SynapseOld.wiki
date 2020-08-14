@@ -4,6 +4,8 @@
 
 **`VersionNumber`** : Gives you the Current Version of Synapse as a number
 
+**`Plugins`** : Gives you a List of all Plugins on the Server
+
 ***
 
 # Log
