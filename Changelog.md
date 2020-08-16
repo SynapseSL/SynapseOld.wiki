@@ -1,10 +1,18 @@
-## v1.2.1
+## UpComing Release
+```
++ Round.MtfTickets
++ Round.ChaosTickets
++ Round.GrantMtfTickets(int tickets, bool overrideLocks = false)
++ Round.GrantChaosTickets(int tickets, bool overrideLocks = false)
+```
+
+## v1.2.1 - latest
 ```
 + PlayerThrowGrenadeEvent
 * update to Scp:SL v.10.0.2
 ```
 
-## v1.2.0 - latest
+## v1.2.0
 ```
 + PlayerHealEvent
 + Player.DropAllItems()
