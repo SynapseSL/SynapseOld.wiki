@@ -1,9 +1,21 @@
 ## UpComing Release
 ```
++ Server.GetObjectof<UnityObject>()
++ Player.HideRank
++ Player.ToString()
++ Player.Fraction
++ Player.DeathPosition
++ Player.AliveTime
++ Player.AuthToken
++ Player.ChangeRoleAtPosition(RoleType role)
++ Player.CurrentItem
 + Round.MtfTickets
 + Round.ChaosTickets
 + Round.GrantMtfTickets(int tickets, bool overrideLocks = false)
 + Round.GrantChaosTickets(int tickets, bool overrideLocks = false)
+
+- Player.showtag()
+- Player.hidetag()
 ```
 
 ## v1.2.1 - latest
