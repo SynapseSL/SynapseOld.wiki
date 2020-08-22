@@ -2,6 +2,8 @@
 ```
 + MapPoint Object
 + Dummy Object
++ Warhead.OutsitePanel
++ Warhead.Enabled
 + Server.GetObjectof<UnityObject>()
 + Player.HideRank
 + Player.ToString()
