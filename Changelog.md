@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ MapPoint Object
 + Dummy Object
 + Server.GetObjectof<UnityObject>()
 + Player.HideRank
