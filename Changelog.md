@@ -19,6 +19,8 @@
 + Round.GrantMtfTickets(int tickets, bool overrideLocks = false)
 + Round.GrantChaosTickets(int tickets, bool overrideLocks = false)
 
+* fixed UnJail
+
 - Player.showtag()
 - Player.hidetag()
 ```
