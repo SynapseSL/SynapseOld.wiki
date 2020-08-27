@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ Translation.ReloadTranslation()
 + ShootEvent
 + MapPoint Object
 + Dummy Object
