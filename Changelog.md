@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ Scp096AddTarget Event
 + Translation.ReloadTranslation()
 + ShootEvent
 + MapPoint Object
