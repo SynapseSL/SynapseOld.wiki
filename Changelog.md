@@ -1,5 +1,7 @@
 ## UpComing Release
 ```
++ Scp106Controller
++ Scp079Controller
 + PocketDimensionLeave Event
 + Scp096AddTarget Event
 + Translation.ReloadTranslation()
