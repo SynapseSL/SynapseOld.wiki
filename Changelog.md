@@ -1,5 +1,6 @@
 ## UpComing Release
 ```
++ PocketDimensionLeave Event
 + Scp096AddTarget Event
 + Translation.ReloadTranslation()
 + ShootEvent
