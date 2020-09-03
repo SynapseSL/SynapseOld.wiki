@@ -15,6 +15,7 @@
 * **[Plugins](https://github.com/moelrobi/Synapse/wiki/Plugins)**
 * **[Configs](https://github.com/moelrobi/Synapse/wiki/Configs)**
 * **[Commands](https://github.com/moelrobi/Synapse/wiki/Synapse-Commands)**
+* **[KeyBind System](https://github.com/SynapseSL/Synapse/wiki/KeyBind)**
 
 ## Developer Guides
 
